@@ -98,4 +98,46 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/udia/layer-6"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/udia/layer-6"/>
   </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/wsca/facet-1</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-1"/>
+  </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-1</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-1"/>
+  </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/wsca/facet-2</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-2"/>
+  </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-2</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-2"/>
+  </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/wsca/facet-3</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-3"/>
+  </url>
+  <url>
+    <loc>https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-3</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://thegap-framework.github.io/thegap-framework/zh-Hant/wsca/facet-3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thegap-framework.github.io/thegap-framework/wsca/facet-3"/>
+  </url>
 </urlset>
