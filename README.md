@@ -129,6 +129,8 @@ Both applications derive legal defensibility from product architecture, not disc
 | `wsca-v1.json` | WSCA V1 — 90 thought-loop contexts, 3 facets, machine-readable |
 | `WHITEPAPER.md` | THE GAP Framework whitepaper V1.0 |
 | `LICENSE` | Creative Commons Attribution 4.0 International |
+| `engineering/` | Engineering Artifact rc.2: Framework Axioms, Governance & Versioning, Event Schema, Implementation Guide, diagrams, test vectors, validation results, reference implementation. Post-publication material; the published paper remains the sole V1 normative baseline. |
+| `docs/` | Standard site with spec-ID anchors for the 82 UDIA and 90 WSCA contexts: https://thegap-framework.github.io/thegap-framework/ |
 
 ---
 
