@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "fr",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Suppression du compte",
+      "irreversibilityNote": "Une fois le compte supprimé, aucune des données associées ne peut être récupérée."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Effacement des données dans le cloud",
+      "irreversibilityNote": "Les données cloud effacées de cette manière ne peuvent pas être restaurées sans une sauvegarde distincte."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Suppression de l’historique de discussion",
+      "irreversibilityNote": "Les historiques de conversation supprimés d’une plateforme ne peuvent pas être récupérés."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Suppression de photos ou de fichiers",
+      "irreversibilityNote": "Les fichiers supprimés sans sauvegarde disparaissent définitivement et ne peuvent pas être récupérés."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Suppression d’une sauvegarde",
+      "irreversibilityNote": "Supprimer une sauvegarde supprime la seule voie de récupération des données qu’elle contient."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A1",
+      "groupName": "Suppression définitive",
+      "title": "Destruction d’une clé blockchain",
+      "irreversibilityNote": "Une fois une clé privée détruite, tous les actifs ou enregistrements qu’elle contrôle deviennent définitivement inaccessibles."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A2",
+      "groupName": "Publication irréversible",
+      "title": "Publication publique",
+      "irreversibilityNote": "Même s’il est supprimé ensuite, un contenu public peut déjà avoir été vu, partagé ou archivé."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A2",
+      "groupName": "Publication irréversible",
+      "title": "Commentaire public",
+      "irreversibilityNote": "Les commentaires sur des plateformes publiques peuvent avoir été capturés avant leur suppression."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A2",
+      "groupName": "Publication irréversible",
+      "title": "Mise en ligne d’une vidéo",
+      "irreversibilityNote": "Une fois en ligne, une vidéo peut être visionnée et téléchargée ; sa diffusion échappe à votre contrôle avant sa suppression."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A2",
+      "groupName": "Publication irréversible",
+      "title": "Publication d’une story ou d’un reel",
+      "irreversibilityNote": "Le contenu court est diffusé immédiatement et peut être enregistré par d’autres avant son expiration."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A2",
+      "groupName": "Publication irréversible",
+      "title": "Envoi d’un signalement anonyme",
+      "irreversibilityNote": "Une fois envoyé, un signalement anonyme déclenche des procédures que vous ne pouvez ni retirer ni infléchir."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A3",
+      "groupName": "Immuabilité après envoi",
+      "title": "Dépôt d’un formulaire administratif",
+      "irreversibilityNote": "Les dépôts officiels créent des enregistrements formels ; les corriger exige d’engager une procédure distincte."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A3",
+      "groupName": "Immuabilité après envoi",
+      "title": "Envoi d’une candidature",
+      "irreversibilityNote": "Une candidature envoyée est reçue immédiatement ; la retirer suppose de contacter vous-même le destinataire."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A3",
+      "groupName": "Immuabilité après envoi",
+      "title": "Dépôt de pièces de dossier",
+      "irreversibilityNote": "Les documents déposés entrent dans un processus d’examen qui se poursuit sans autre confirmation de votre part."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A3",
+      "groupName": "Immuabilité après envoi",
+      "title": "Finalisation d’une inscription",
+      "irreversibilityNote": "Finaliser une inscription crée un enregistrement et peut entraîner des obligations ou engagements ultérieurs."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A3",
+      "groupName": "Immuabilité après envoi",
+      "title": "Publication d’une note ou d’un avis",
+      "irreversibilityNote": "Les avis publics sont visibles immédiatement et peuvent influencer d’autres personnes avant que vous ayez pu les modifier."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A4",
+      "groupName": "Engagement cryptographique et blockchain",
+      "title": "Transfert de cryptomonnaie",
+      "irreversibilityNote": "Les transactions blockchain ne peuvent pas être annulées. Des fonds envoyés à une mauvaise adresse ne peuvent pas être récupérés."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A4",
+      "groupName": "Engagement cryptographique et blockchain",
+      "title": "Transaction NFT",
+      "irreversibilityNote": "Les transferts de NFT sont inscrits de façon permanente sur la blockchain et ne peuvent pas être annulés."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A4",
+      "groupName": "Engagement cryptographique et blockchain",
+      "title": "Autorisation de portefeuille",
+      "irreversibilityNote": "Une autorisation de portefeuille continue de permettre à un tiers d’accéder à vos actifs jusqu’à sa révocation explicite."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A4",
+      "groupName": "Engagement cryptographique et blockchain",
+      "title": "Vote dans une DAO",
+      "irreversibilityNote": "Un vote on-chain est définitif dès son envoi et ne peut être ni modifié ni retiré."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Caractère définitif des données",
+      "group": "A4",
+      "groupName": "Engagement cryptographique et blockchain",
+      "title": "Déploiement d’un contrat intelligent",
+      "irreversibilityNote": "Les contrats déployés s’exécutent automatiquement. Les erreurs de code ne peuvent pas être corrigées après le déploiement."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B1",
+      "groupName": "Paiements et virements",
+      "title": "Virement bancaire",
+      "irreversibilityNote": "Les virements bancaires sont traités immédiatement. Les annuler nécessite la coopération du bénéficiaire."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B1",
+      "groupName": "Paiements et virements",
+      "title": "Virement international",
+      "irreversibilityNote": "Une fois traités, les virements internationaux sont difficiles à rappeler et peuvent entraîner des frais supplémentaires."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B1",
+      "groupName": "Paiements et virements",
+      "title": "Paiement en cryptomonnaie",
+      "irreversibilityNote": "Les paiements en cryptomonnaie sont définitifs une fois confirmés on-chain. Il n’existe aucun mécanisme de rétrofacturation."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B1",
+      "groupName": "Paiements et virements",
+      "title": "Achat impulsif",
+      "irreversibilityNote": "De nombreux achats, en particulier de biens numériques, ne sont pas remboursables une fois effectués."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B1",
+      "groupName": "Paiements et virements",
+      "title": "Activation d’un abonnement",
+      "irreversibilityNote": "La facturation commence dès l’activation. La résiliation arrête les prélèvements futurs, mais la période en cours n’est généralement pas remboursée."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B2",
+      "groupName": "Investissement et cession d’actifs",
+      "title": "Achat d’actions ou de fonds",
+      "irreversibilityNote": "Les ordres au marché s’exécutent au prix actuel. Le prix réel de la transaction peut différer de celui que vous avez vu."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B2",
+      "groupName": "Investissement et cession d’actifs",
+      "title": "Liquidation d’actifs",
+      "irreversibilityNote": "Vendre un actif le convertit en liquidités au prix du marché actuel ; la transaction ne peut pas être annulée."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B2",
+      "groupName": "Investissement et cession d’actifs",
+      "title": "Résiliation anticipée d’un contrat",
+      "irreversibilityNote": "Une résiliation anticipée entraîne généralement des pénalités et la perte des avantages accumulés."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B2",
+      "groupName": "Investissement et cession d’actifs",
+      "title": "Rachat d’un contrat d’assurance",
+      "irreversibilityNote": "Un rachat anticipé se traduit généralement par un versement réduit et met fin à la couverture future."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B2",
+      "groupName": "Investissement et cession d’actifs",
+      "title": "Résiliation d’une police d’assurance",
+      "irreversibilityNote": "La résiliation met fin à la couverture immédiatement. Une nouvelle souscription peut exiger une nouvelle sélection médicale à des primes plus élevées."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B3",
+      "groupName": "Engagement financier à long terme",
+      "title": "Engagement d’abonnement à long terme",
+      "irreversibilityNote": "Les abonnements pluriannuels figent des obligations de paiement. Une résiliation peut ne pas rembourser la période restante."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B3",
+      "groupName": "Engagement financier à long terme",
+      "title": "Achat d’un contrat de service",
+      "irreversibilityNote": "Les contrats de service créent des obligations financières continues ; en sortir de manière anticipée entraîne généralement des pénalités."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B3",
+      "groupName": "Engagement financier à long terme",
+      "title": "Autorisation de carte bancaire",
+      "irreversibilityNote": "Les débits interviennent dès l’autorisation. La résolution d’une contestation prend du temps et n’est pas garantie."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Engagement de capital",
+      "group": "B3",
+      "groupName": "Engagement financier à long terme",
+      "title": "Mise en place d’un prélèvement automatique",
+      "irreversibilityNote": "Les prélèvements automatiques prennent effet immédiatement. Vous devez les suivre et les annuler vous-même si nécessaire."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Recontacter un ex",
+      "irreversibilityNote": "Rouvrir un canal de communication fermé modifie l’état de la relation. La réponse de l’autre personne — ou son silence — devient irréversible dès que le message est vu."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Message de rupture",
+      "irreversibilityNote": "Un message envoyé ne peut pas être annulé. Le destinataire le verra."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Message d’excuses",
+      "irreversibilityNote": "Des excuses envoyées redéfinissent la relation. Le destinataire les interprétera à sa manière."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Message d’accusation",
+      "irreversibilityNote": "Une accusation envoyée ne peut pas être reprise. Son impact sur la relation est immédiat."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Message de menace",
+      "irreversibilityNote": "Une menace envoyée ne peut pas être retirée et peut entraîner des conséquences juridiques au-delà de la relation."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C1",
+      "groupName": "Message émotionnel",
+      "title": "Révélation d’un secret",
+      "irreversibilityNote": "Un message partagé ne peut pas être repris. Le fait que le destinataire en ait connaissance est définitif."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C2",
+      "groupName": "Changement de relation sociale",
+      "title": "Bloquer quelqu’un",
+      "irreversibilityNote": "Bloquer met fin à la possibilité pour l’autre personne de vous contacter et peut modifier durablement la relation."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C2",
+      "groupName": "Changement de relation sociale",
+      "title": "Quitter un groupe",
+      "irreversibilityNote": "Quitter un groupe supprime votre accès à son historique et peut être perçu comme une rupture sociale par les autres membres."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C2",
+      "groupName": "Changement de relation sociale",
+      "title": "Se désabonner ou retirer un ami",
+      "irreversibilityNote": "L’autre personne peut s’en apercevoir, et la relation sociale entre vous peut en être modifiée."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C2",
+      "groupName": "Changement de relation sociale",
+      "title": "Changement de statut amoureux",
+      "irreversibilityNote": "Modifier publiquement son statut amoureux en informe votre réseau et change la manière dont les autres vous perçoivent."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C2",
+      "groupName": "Changement de relation sociale",
+      "title": "Aveu ou déclaration publique",
+      "irreversibilityNote": "Une déclaration publique est visible immédiatement et ne peut pas être entièrement retirée une fois vue."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C3",
+      "groupName": "Changement d’identité numérique",
+      "title": "Changement de nom d’utilisateur ou de nom affiché",
+      "irreversibilityNote": "Changer le nom d’un compte rompt les liens avec les traces passées et peut dérouter les personnes qui vous connaissent."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C3",
+      "groupName": "Changement d’identité numérique",
+      "title": "Suppression d’un compte de réseau social",
+      "irreversibilityNote": "Supprimer un compte efface votre présence et vos abonnés. Le délai de récupération est court ou inexistant."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C3",
+      "groupName": "Changement d’identité numérique",
+      "title": "Suppression du profil LinkedIn",
+      "irreversibilityNote": "Supprimer un profil professionnel efface votre parcours professionnel public et vos connexions de réseau."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C3",
+      "groupName": "Changement d’identité numérique",
+      "title": "Suppression d’un profil sur une application de rencontre",
+      "irreversibilityNote": "Supprimer un profil efface généralement aussi l’historique des correspondances et les conversations, qui ne peuvent pas être restaurés."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Transfert d’identité",
+      "group": "C3",
+      "groupName": "Changement d’identité numérique",
+      "title": "Passage d’un compte public à privé",
+      "irreversibilityNote": "Passer en privé retire immédiatement le compte de la recherche publique et peut réduire une audience qu’il ne sera pas possible de retrouver."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D1",
+      "groupName": "Signature électronique",
+      "title": "Signature d’un NDA",
+      "irreversibilityNote": "Signer un NDA crée, dès la signature, des obligations de confidentialité juridiquement exécutoires."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D1",
+      "groupName": "Signature électronique",
+      "title": "Signature d’un contrat",
+      "irreversibilityNote": "Une fois le contrat signé, vous êtes lié par ses clauses. Y mettre fin exige l’accord de l’autre partie ou une procédure judiciaire."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D1",
+      "groupName": "Signature électronique",
+      "title": "Signature d’un accord de confidentialité",
+      "irreversibilityNote": "La signature crée des obligations de confidentialité immédiates et irrévocables."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D1",
+      "groupName": "Signature électronique",
+      "title": "Signature d’une clause de non-concurrence",
+      "irreversibilityNote": "Signer une clause de non-concurrence restreint vos possibilités d’emploi futures pendant la durée prévue."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D2",
+      "groupName": "Dépôt de documents juridiques",
+      "title": "Déclaration d’impôts",
+      "irreversibilityNote": "Une déclaration déposée crée un enregistrement officiel. Toute correction exige une procédure formelle de rectification."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D2",
+      "groupName": "Dépôt de documents juridiques",
+      "title": "Création d’une société",
+      "irreversibilityNote": "Créer une société fait naître une personne morale soumise à des obligations. La dissolution relève d’une procédure formelle distincte."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D2",
+      "groupName": "Dépôt de documents juridiques",
+      "title": "Dépôt de marque",
+      "irreversibilityNote": "Une demande entre dans le registre public et entraîne des frais quel que soit le résultat final."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D2",
+      "groupName": "Dépôt de documents juridiques",
+      "title": "Dépôt de brevet",
+      "irreversibilityNote": "Une demande de brevet rend publique votre invention au bout de 18 mois et ne peut pas être retirée."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D3",
+      "groupName": "Contentieux et signalements",
+      "title": "Engagement d’une action en justice",
+      "irreversibilityNote": "Engager une action en justice ouvre une procédure formelle ; se désister en cours de route est difficile et coûteux."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D3",
+      "groupName": "Contentieux et signalements",
+      "title": "Signalement d’un compte ou d’un contenu",
+      "irreversibilityNote": "Un signalement envoyé déclenche un processus d’examen de la plateforme qui se déroule indépendamment de vous."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D3",
+      "groupName": "Contentieux et signalements",
+      "title": "Réclamation formelle contre une entreprise",
+      "irreversibilityNote": "Une réclamation formelle crée un enregistrement et déclenche des procédures qui affectent l’autre partie."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Engagement juridique",
+      "group": "D3",
+      "groupName": "Contentieux et signalements",
+      "title": "Dépôt d’un témoignage ou d’une déclaration formelle",
+      "irreversibilityNote": "Un témoignage déposé entre dans le dossier officiel ; toute correction exige une procédure formelle."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E1",
+      "groupName": "Consentement médical",
+      "title": "Signature d’un consentement chirurgical",
+      "irreversibilityNote": "Signer un formulaire de consentement chirurgical autorise une intervention aux effets physiques qui ne peuvent pas être entièrement inversés."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E1",
+      "groupName": "Consentement médical",
+      "title": "Autorisation de partage de données médicales",
+      "irreversibilityNote": "Les données médicales transmises à un destinataire ne peuvent pas être reprises auprès de ce destinataire."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E1",
+      "groupName": "Consentement médical",
+      "title": "Téléversement d’un rapport de diagnostic",
+      "irreversibilityNote": "Les dossiers de santé téléversés entrent dans des systèmes dont vous ne pourrez peut-être pas les retirer entièrement."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E2",
+      "groupName": "Engagement de santé à long terme",
+      "title": "Début d’un traitement",
+      "irreversibilityNote": "Commencer un traitement crée un dossier médical et peut avoir des effets physiologiques qui s’accumulent avec le temps."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E2",
+      "groupName": "Engagement de santé à long terme",
+      "title": "Arrêt d’un traitement",
+      "irreversibilityNote": "Arrêter un traitement peut avoir des conséquences médicales. La trace de cette interruption fait partie de votre historique de santé."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Engagement médical",
+      "group": "E2",
+      "groupName": "Engagement de santé à long terme",
+      "title": "Inscription comme donneur d’organes",
+      "irreversibilityNote": "L’inscription au don est un enregistrement formel. L’annuler exige une procédure de retrait explicite."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F1",
+      "groupName": "Autorisation d’agents d’IA",
+      "title": "Accorder à une IA le pouvoir d’achat",
+      "irreversibilityNote": "Dès qu’un agent d’IA est autorisé à acheter en votre nom, des transactions peuvent avoir lieu sans autre confirmation de votre part."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F1",
+      "groupName": "Autorisation d’agents d’IA",
+      "title": "Accorder à une IA le droit de publier sur les réseaux sociaux",
+      "irreversibilityNote": "Le contenu publié par un agent d’IA en votre nom est public sous votre nom et ne peut pas être relu au préalable."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F1",
+      "groupName": "Autorisation d’agents d’IA",
+      "title": "Activation du trading automatisé",
+      "irreversibilityNote": "Le trading automatisé s’exécute en continu sans exiger votre confirmation pour chaque transaction."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F2",
+      "groupName": "Patrimoine numérique",
+      "title": "Désignation d’un contact légataire",
+      "irreversibilityNote": "Le contact légataire désigné pourra accéder à votre présence numérique après votre décès."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F2",
+      "groupName": "Patrimoine numérique",
+      "title": "Rédaction d’un testament numérique",
+      "irreversibilityNote": "Un testament numérique précise le sort de vos comptes après votre décès. Le modifier exige de rédiger un nouveau document."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F2",
+      "groupName": "Patrimoine numérique",
+      "title": "Désignation d’un héritier de compte",
+      "irreversibilityNote": "Désigner un héritier de compte transfère le contrôle de vos actifs à une autre personne lorsque les conditions de déclenchement sont réunies."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F3",
+      "groupName": "Liaison biométrique",
+      "title": "Liaison de la reconnaissance faciale",
+      "irreversibilityNote": "Les données biométriques liées à un compte, une fois enregistrées, ne peuvent pas être entièrement supprimées de tous les systèmes."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F3",
+      "groupName": "Liaison biométrique",
+      "title": "Inscription à une vérification d’identité permanente",
+      "irreversibilityNote": "Une liaison d’identité permanente rattache votre identité physique à un système numérique et est difficile à révoquer."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F4",
+      "groupName": "Compagnon IA et relation",
+      "title": "Suppression d’un compagnon IA",
+      "irreversibilityNote": "Supprimer un compagnon IA efface tout l’historique des conversations et la compréhension de vous qu’il a accumulée."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F4",
+      "groupName": "Compagnon IA et relation",
+      "title": "Partage de données personnelles sensibles avec un système d’IA",
+      "irreversibilityNote": "Les données partagées avec un système d’IA peuvent servir à l’entraînement et ne peuvent pas être entièrement reprises."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F4",
+      "groupName": "Compagnon IA et relation",
+      "title": "Accorder à un agent d’IA l’accès à des comptes personnels",
+      "irreversibilityNote": "Dès qu’un agent d’IA a accès à un compte, il peut agir en votre nom sur tous les services connectés."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F5",
+      "groupName": "Engagement envers des systèmes autonomes",
+      "title": "Déploiement d’un agent autonome",
+      "irreversibilityNote": "Un agent autonome déployé commence à agir de manière indépendante. Ses actions peuvent être difficiles à retracer ou à annuler."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Autonomie émergente",
+      "group": "F5",
+      "groupName": "Engagement envers des systèmes autonomes",
+      "title": "Transfert irréversible de la propriété d’un actif numérique",
+      "irreversibilityNote": "La propriété d’un actif numérique transférée sur une blockchain est permanente et exige que le destinataire la restitue de lui-même."
+    }
+  ]
+}

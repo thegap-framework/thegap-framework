@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "ja",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "アカウントの削除",
+      "irreversibilityNote": "削除すると、関連するすべてのデータは復元できません。"
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "クラウドデータの消去",
+      "irreversibilityNote": "この方法で消去したクラウドデータは、別途バックアップがない限り復元できません。"
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "チャット履歴の削除",
+      "irreversibilityNote": "プラットフォームから削除された会話記録は復元できません。"
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "写真やファイルの削除",
+      "irreversibilityNote": "バックアップのないまま削除したファイルは完全に失われ、取り戻せません。"
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "バックアップの削除",
+      "irreversibilityNote": "バックアップを削除すると、そこに含まれるデータの唯一の復元手段が失われます。"
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A1",
+      "groupName": "完全削除",
+      "title": "ブロックチェーン秘密鍵の破棄",
+      "irreversibilityNote": "秘密鍵を破棄すると、それが管理するすべての資産や記録に永久にアクセスできなくなります。"
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A2",
+      "groupName": "取り消せない公開",
+      "title": "公開投稿",
+      "irreversibilityNote": "後で削除しても、公開されたコンテンツはすでに閲覧・共有・保存されている可能性があります。"
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A2",
+      "groupName": "取り消せない公開",
+      "title": "公開コメント",
+      "irreversibilityNote": "公開プラットフォーム上のコメントは、削除前にスクリーンショットを撮られている可能性があります。"
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A2",
+      "groupName": "取り消せない公開",
+      "title": "動画のアップロード",
+      "irreversibilityNote": "アップロードした動画は閲覧・ダウンロードが可能になり、削除するまでの拡散は自分では管理できません。"
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A2",
+      "groupName": "取り消せない公開",
+      "title": "ストーリーやリールの公開",
+      "irreversibilityNote": "ショート形式のコンテンツは即座に配信され、期限切れになる前に他者に保存される可能性があります。"
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A2",
+      "groupName": "取り消せない公開",
+      "title": "匿名通報の送信",
+      "irreversibilityNote": "送信された匿名通報は、取り消しや介入ができない手続きを開始させます。"
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A3",
+      "groupName": "送信後の変更不能性",
+      "title": "行政書類の提出",
+      "irreversibilityNote": "公的な提出は正式な記録となり、訂正には別の手続きを開始する必要があります。"
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A3",
+      "groupName": "送信後の変更不能性",
+      "title": "応募書類の送信",
+      "irreversibilityNote": "送信した応募は即座に届き、取り下げるには相手先へ自ら連絡する必要があります。"
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A3",
+      "groupName": "送信後の変更不能性",
+      "title": "申請書類の提出",
+      "irreversibilityNote": "提出した書類は審査手続きに入り、その後あなたの確認なしに進みます。"
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A3",
+      "groupName": "送信後の変更不能性",
+      "title": "登録の完了",
+      "irreversibilityNote": "登録を完了すると記録が作成され、その後の義務やコミットメントが生じる場合があります。"
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A3",
+      "groupName": "送信後の変更不能性",
+      "title": "評価やレビューの公開",
+      "irreversibilityNote": "公開レビューは即座に表示され、編集する機会を得る前に他者へ影響を与える可能性があります。"
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A4",
+      "groupName": "暗号・ブロックチェーン上のコミットメント",
+      "title": "暗号資産の送金",
+      "irreversibilityNote": "ブロックチェーン上の取引は取り消せません。誤ったアドレスに送った資金は取り戻せません。"
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A4",
+      "groupName": "暗号・ブロックチェーン上のコミットメント",
+      "title": "NFT 取引",
+      "irreversibilityNote": "NFT の移転はブロックチェーンに永久に記録され、取り消せません。"
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A4",
+      "groupName": "暗号・ブロックチェーン上のコミットメント",
+      "title": "ウォレットの承認",
+      "irreversibilityNote": "ウォレットの承認は、明示的に取り消すまで第三者による資産へのアクセスを許可し続けます。"
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A4",
+      "groupName": "暗号・ブロックチェーン上のコミットメント",
+      "title": "DAO での投票",
+      "irreversibilityNote": "オンチェーン投票は送信した時点で確定し、変更も撤回もできません。"
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "データの終局性",
+      "group": "A4",
+      "groupName": "暗号・ブロックチェーン上のコミットメント",
+      "title": "スマートコントラクトのデプロイ",
+      "irreversibilityNote": "デプロイされたコントラクトは自動的に実行されます。デプロイ後にコードの誤りを修正することはできません。"
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B1",
+      "groupName": "支払いと送金",
+      "title": "銀行振込",
+      "irreversibilityNote": "銀行振込は即座に処理されます。取り消しには受取人の協力が必要です。"
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B1",
+      "groupName": "支払いと送金",
+      "title": "海外送金",
+      "irreversibilityNote": "海外送金は一度処理されると取り戻すのが難しく、追加手数料がかかる場合があります。"
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B1",
+      "groupName": "支払いと送金",
+      "title": "暗号資産による支払い",
+      "irreversibilityNote": "暗号資産による支払いはオンチェーンで確定した時点で最終的なものとなります。チャージバックの仕組みはありません。"
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B1",
+      "groupName": "支払いと送金",
+      "title": "衝動買い",
+      "irreversibilityNote": "多くの購入、とくにデジタル商品は、完了すると返金できません。"
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B1",
+      "groupName": "支払いと送金",
+      "title": "サブスクリプションの開始",
+      "irreversibilityNote": "開始と同時に課金が始まります。解約すると今後の請求は止まりますが、通常、当期分は返金されません。"
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B2",
+      "groupName": "投資と資産の処分",
+      "title": "株式や投資信託の購入",
+      "irreversibilityNote": "成行注文は現在の価格で約定します。実際の取引価格は表示されていた価格と異なる場合があります。"
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B2",
+      "groupName": "投資と資産の処分",
+      "title": "資産の売却",
+      "irreversibilityNote": "資産を売却すると現在の市場価格で現金化され、その取引は取り消せません。"
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B2",
+      "groupName": "投資と資産の処分",
+      "title": "契約の中途解約",
+      "irreversibilityNote": "中途解約には通常違約金が発生し、それまでに積み上がった特典が失われます。"
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B2",
+      "groupName": "投資と資産の処分",
+      "title": "保険の解約返戻",
+      "irreversibilityNote": "早期の解約返戻は通常受取額が少なくなり、以後の保障も終了します。"
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B2",
+      "groupName": "投資と資産の処分",
+      "title": "保険契約の解除",
+      "irreversibilityNote": "解除すると保障は即座に終了します。再加入には新たな審査が必要となり、保険料が高くなる場合があります。"
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B3",
+      "groupName": "長期の金銭的コミットメント",
+      "title": "長期サブスクリプションの縛り",
+      "irreversibilityNote": "複数年のサブスクリプションは支払い義務を固定します。解約しても残りの期間分は返金されない場合があります。"
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B3",
+      "groupName": "長期の金銭的コミットメント",
+      "title": "サービス契約の購入",
+      "irreversibilityNote": "サービス契約は継続的な金銭的義務を生み、途中で抜けるには通常違約金がかかります。"
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B3",
+      "groupName": "長期の金銭的コミットメント",
+      "title": "クレジットカードの承認",
+      "irreversibilityNote": "承認と同時に請求が発生します。異議申し立ての解決には時間がかかり、保証もありません。"
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "資本のコミットメント",
+      "group": "B3",
+      "groupName": "長期の金銭的コミットメント",
+      "title": "自動支払いの設定",
+      "irreversibilityNote": "自動支払いは即座に有効になります。必要に応じて自ら把握し、解約する必要があります。"
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "元恋人への連絡",
+      "irreversibilityNote": "閉じていた連絡経路を再び開くと、関係の状態が変わります。メッセージが読まれた時点で、相手の反応――あるいは沈黙――は取り消せないものになります。"
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "別れのメッセージ",
+      "irreversibilityNote": "一度送ったメッセージは取り消せません。受信者はそれを目にします。"
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "謝罪のメッセージ",
+      "irreversibilityNote": "一度送った謝罪は関係を定義し直します。受信者はそれを自分なりに解釈します。"
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "非難のメッセージ",
+      "irreversibilityNote": "一度送った非難は取り消せません。関係への影響は即座に生じます。"
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "脅迫のメッセージ",
+      "irreversibilityNote": "一度送った脅迫は撤回できず、関係を超えた法的な結果を招く可能性があります。"
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C1",
+      "groupName": "感情的なメッセージ",
+      "title": "秘密の打ち明け",
+      "irreversibilityNote": "共有したメッセージは取り消せません。受信者がそれを知ったという事実は永久に残ります。"
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C2",
+      "groupName": "社会的関係の変化",
+      "title": "相手のブロック",
+      "irreversibilityNote": "ブロックすると相手はあなたに連絡できなくなり、関係が永久に変わる可能性があります。"
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C2",
+      "groupName": "社会的関係の変化",
+      "title": "グループからの退出",
+      "irreversibilityNote": "退出するとグループの履歴にアクセスできなくなり、他のメンバーには社会的な決別と受け取られる可能性があります。"
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C2",
+      "groupName": "社会的関係の変化",
+      "title": "フォロー解除や友達解除",
+      "irreversibilityNote": "相手が気づく可能性があり、その結果、二人の社会的な関係が変わる場合があります。"
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C2",
+      "groupName": "社会的関係の変化",
+      "title": "交際ステータスの変更",
+      "irreversibilityNote": "交際ステータスを公開で変更すると、つながりのある人々に通知され、周囲からの見られ方が変わります。"
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C2",
+      "groupName": "社会的関係の変化",
+      "title": "公開での告白や宣言",
+      "irreversibilityNote": "公開の宣言は即座に表示され、一度見られると完全には撤回できません。"
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C3",
+      "groupName": "デジタルアイデンティティの変更",
+      "title": "ユーザー名や表示名の変更",
+      "irreversibilityNote": "アカウント名を変更すると過去の記録とのつながりが切れ、あなたを知る人を混乱させる可能性があります。"
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C3",
+      "groupName": "デジタルアイデンティティの変更",
+      "title": "ソーシャルメディアアカウントの削除",
+      "irreversibilityNote": "アカウントを削除すると、あなたの存在とフォロワーが失われます。復元できる期間は短いか、まったくありません。"
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C3",
+      "groupName": "デジタルアイデンティティの変更",
+      "title": "LinkedIn プロフィールの削除",
+      "irreversibilityNote": "職業上のプロフィールを削除すると、公開されている職歴とネットワーク上のつながりが消えます。"
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C3",
+      "groupName": "デジタルアイデンティティの変更",
+      "title": "マッチングアプリのプロフィール削除",
+      "irreversibilityNote": "プロフィールを削除すると、通常はマッチ履歴と会話記録も削除され、復元できません。"
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "アイデンティティの移転",
+      "group": "C3",
+      "groupName": "デジタルアイデンティティの変更",
+      "title": "公開アカウントから非公開への切り替え",
+      "irreversibilityNote": "非公開に切り替えると、アカウントは即座に公開検索から外れ、回復できないリーチの低下が生じる可能性があります。"
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D1",
+      "groupName": "電子署名",
+      "title": "NDA への署名",
+      "irreversibilityNote": "NDA に署名すると、署名した時点で法的に執行可能な守秘義務が生じます。"
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D1",
+      "groupName": "電子署名",
+      "title": "契約書への署名",
+      "irreversibilityNote": "署名すると契約条件に拘束されます。解除には相手方の合意か法的手続きが必要です。"
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D1",
+      "groupName": "電子署名",
+      "title": "秘密保持契約への署名",
+      "irreversibilityNote": "署名すると、即座に撤回不能な守秘義務が生じます。"
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D1",
+      "groupName": "電子署名",
+      "title": "競業避止条項への署名",
+      "irreversibilityNote": "競業避止条項に署名すると、定められた期間、将来の就業の選択肢が制限されます。"
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D2",
+      "groupName": "法的書類の提出",
+      "title": "税務申告",
+      "irreversibilityNote": "提出した税務申告は公式の記録となります。訂正には正式な修正申告の手続きが必要です。"
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D2",
+      "groupName": "法的書類の提出",
+      "title": "会社設立",
+      "irreversibilityNote": "会社を設立すると義務を負う法人が生まれます。解散は別の正式な手続きです。"
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D2",
+      "groupName": "法的書類の提出",
+      "title": "商標出願",
+      "irreversibilityNote": "出願は公開記録に載り、最終的な結果にかかわらず費用が発生します。"
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D2",
+      "groupName": "法的書類の提出",
+      "title": "特許出願",
+      "irreversibilityNote": "特許出願は 18 か月後に発明を公開し、取り下げることはできません。"
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D3",
+      "groupName": "訴訟と通報",
+      "title": "訴訟の提起",
+      "irreversibilityNote": "訴訟を提起すると正式な手続きが始まり、途中で取り下げるのは難しく費用もかかります。"
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D3",
+      "groupName": "訴訟と通報",
+      "title": "アカウントやコンテンツの通報",
+      "irreversibilityNote": "送信した通報はプラットフォームの審査手続きを開始させ、その手続きはあなたとは無関係に進みます。"
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D3",
+      "groupName": "訴訟と通報",
+      "title": "企業への正式な苦情申し立て",
+      "irreversibilityNote": "正式な苦情は記録を作り、相手方に影響する手続きを開始させます。"
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "法的拘束",
+      "group": "D3",
+      "groupName": "訴訟と通報",
+      "title": "証言や正式な陳述の提出",
+      "irreversibilityNote": "提出した証言は公式の記録に入り、訂正には正式な手続きが必要です。"
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E1",
+      "groupName": "医療上の同意",
+      "title": "手術同意書への署名",
+      "irreversibilityNote": "手術同意書に署名すると、完全には元に戻せない身体的影響を伴う処置を承認することになります。"
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E1",
+      "groupName": "医療上の同意",
+      "title": "医療データ共有の承認",
+      "irreversibilityNote": "受取人に送信された医療データは、その受取人から取り戻すことはできません。"
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E1",
+      "groupName": "医療上の同意",
+      "title": "診断レポートのアップロード",
+      "irreversibilityNote": "アップロードした健康記録はシステムに取り込まれ、そこから完全に削除できない場合があります。"
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E2",
+      "groupName": "長期的な健康上のコミットメント",
+      "title": "治療の開始",
+      "irreversibilityNote": "治療を始めると医療記録が作られ、時間とともに蓄積する生理的な影響が生じる場合があります。"
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E2",
+      "groupName": "長期的な健康上のコミットメント",
+      "title": "治療の中止",
+      "irreversibilityNote": "治療を中止すると医学的な影響が生じる可能性があります。中断の記録はあなたの健康履歴の一部になります。"
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "医療上のコミットメント",
+      "group": "E2",
+      "groupName": "長期的な健康上のコミットメント",
+      "title": "臓器提供の登録",
+      "irreversibilityNote": "提供の登録は正式な記録です。取り消すには明示的な撤回手続きが必要です。"
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F1",
+      "groupName": "AI エージェントへの権限付与",
+      "title": "AI への購入権限の付与",
+      "irreversibilityNote": "AI エージェントにあなたに代わって購入する権限を与えると、あなたの追加の確認なしに取引が行われる可能性があります。"
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F1",
+      "groupName": "AI エージェントへの権限付与",
+      "title": "AI へのソーシャルメディア投稿権限の付与",
+      "irreversibilityNote": "AI エージェントがあなたに代わって公開したコンテンツは、あなたの名前で公開され、事前に確認することはできません。"
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F1",
+      "groupName": "AI エージェントへの権限付与",
+      "title": "自動売買の有効化",
+      "irreversibilityNote": "自動売買は、取引ごとにあなたの確認を求めることなく継続的に実行されます。"
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F2",
+      "groupName": "デジタル遺産",
+      "title": "追悼アカウント管理人の指定",
+      "irreversibilityNote": "指定された管理人は、あなたの死後、あなたのデジタル上の存在にアクセスできるようになります。"
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F2",
+      "groupName": "デジタル遺産",
+      "title": "デジタル遺言の作成",
+      "irreversibilityNote": "デジタル遺言は死後のアカウントの扱いを定めます。変更するには新しい文書を作成する必要があります。"
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F2",
+      "groupName": "デジタル遺産",
+      "title": "アカウント相続人の指定",
+      "irreversibilityNote": "アカウント相続人を指定すると、条件が満たされた時点で資産の管理権が別の人に移ります。"
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F3",
+      "groupName": "生体情報の紐づけ",
+      "title": "顔認証の紐づけ",
+      "irreversibilityNote": "アカウントに紐づけた生体データは、一度登録するとすべてのシステムから完全に削除することはできません。"
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F3",
+      "groupName": "生体情報の紐づけ",
+      "title": "恒久的な本人確認の登録",
+      "irreversibilityNote": "恒久的な本人確認の紐づけは、物理的な身元をデジタルシステムに結びつけ、取り消すのは困難です。"
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F4",
+      "groupName": "AI コンパニオンと関係性",
+      "title": "AI コンパニオンの削除",
+      "irreversibilityNote": "AI コンパニオンを削除すると、すべての会話履歴と、それがあなたについて積み上げてきた理解が失われます。"
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F4",
+      "groupName": "AI コンパニオンと関係性",
+      "title": "AI システムへの機微な個人データの共有",
+      "irreversibilityNote": "AI システムに共有したデータは学習に使われる可能性があり、完全に取り戻すことはできません。"
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F4",
+      "groupName": "AI コンパニオンと関係性",
+      "title": "AI エージェントへの個人アカウントへのアクセス許可",
+      "irreversibilityNote": "AI エージェントがアカウントにアクセスできるようになると、接続されたすべてのサービスであなたに代わって行動できます。"
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F5",
+      "groupName": "自律システムへのコミットメント",
+      "title": "自律エージェントのデプロイ",
+      "irreversibilityNote": "デプロイされた自律エージェントは独立して行動を始めます。その行動は追跡や取り消しが難しい場合があります。"
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "創発的自律性",
+      "group": "F5",
+      "groupName": "自律システムへのコミットメント",
+      "title": "取り消せないデジタル資産の所有権移転",
+      "irreversibilityNote": "ブロックチェーン上で移転したデジタル資産の所有権は永久的で、取り戻すには受取人が自ら返還する必要があります。"
+    }
+  ]
+}

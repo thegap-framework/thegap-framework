@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "cs",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Smazání účtu",
+      "irreversibilityNote": "Po smazání účtu nelze obnovit žádná z přidružených dat."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Vymazání dat v cloudu",
+      "irreversibilityNote": "Data v cloudu vymazaná tímto způsobem nelze bez samostatné zálohy obnovit."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Smazání historie chatu",
+      "irreversibilityNote": "Historii konverzací odstraněnou z platformy nelze obnovit."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Smazání fotografií nebo souborů",
+      "irreversibilityNote": "Soubory smazané bez zálohy jsou nenávratně ztraceny a nelze je získat zpět."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Odstranění zálohy",
+      "irreversibilityNote": "Smazáním zálohy zanikne jediná cesta k obnovení dat, která obsahuje."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A1",
+      "groupName": "Trvalé smazání",
+      "title": "Zničení klíče k blockchainu",
+      "irreversibilityNote": "Po zničení soukromého klíče se všechna aktiva nebo záznamy, které ovládá, stanou trvale nedostupnými."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A2",
+      "groupName": "Nevratné zveřejnění",
+      "title": "Veřejný příspěvek",
+      "irreversibilityNote": "I když bude později smazán, veřejný obsah už mohl být zhlédnut, sdílen nebo archivován."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A2",
+      "groupName": "Nevratné zveřejnění",
+      "title": "Veřejný komentář",
+      "irreversibilityNote": "Komentáře na veřejných platformách mohly být před smazáním zachyceny na snímcích obrazovky."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A2",
+      "groupName": "Nevratné zveřejnění",
+      "title": "Nahrání videa",
+      "irreversibilityNote": "Nahrané video lze sledovat a stahovat; jeho šíření před smazáním je mimo vaši kontrolu."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A2",
+      "groupName": "Nevratné zveřejnění",
+      "title": "Zveřejnění příběhů nebo reels",
+      "irreversibilityNote": "Krátký obsah se šíří okamžitě a ostatní si ho mohou uložit dříve, než vyprší."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A2",
+      "groupName": "Nevratné zveřejnění",
+      "title": "Odeslání anonymního oznámení",
+      "irreversibilityNote": "Odeslané anonymní oznámení spustí postupy, které nemůžete vzít zpět ani ovlivnit."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A3",
+      "groupName": "Neměnnost po odeslání",
+      "title": "Podání úředního formuláře",
+      "irreversibilityNote": "Oficiální podání vytváří formální záznam; oprava vyžaduje samostatný postup."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A3",
+      "groupName": "Neměnnost po odeslání",
+      "title": "Odeslání žádosti o zaměstnání",
+      "irreversibilityNote": "Odeslaná žádost je doručena okamžitě; chcete-li ji stáhnout, musíte sami kontaktovat příjemce."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A3",
+      "groupName": "Neměnnost po odeslání",
+      "title": "Podání dokumentů k žádosti",
+      "irreversibilityNote": "Podané dokumenty vstupují do posuzovacího procesu, který pokračuje bez vašeho dalšího potvrzení."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A3",
+      "groupName": "Neměnnost po odeslání",
+      "title": "Dokončení registrace",
+      "irreversibilityNote": "Dokončení registrace vytvoří záznam a může vést k následným povinnostem nebo závazkům."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A3",
+      "groupName": "Neměnnost po odeslání",
+      "title": "Zveřejnění hodnocení nebo recenze",
+      "irreversibilityNote": "Veřejné recenze jsou viditelné okamžitě a mohou ovlivnit ostatní dříve, než je stihnete upravit."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A4",
+      "groupName": "Kryptografický závazek a závazek na blockchainu",
+      "title": "Převod kryptoměny",
+      "irreversibilityNote": "Transakce na blockchainu nelze vrátit. Prostředky odeslané na chybnou adresu nelze získat zpět."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A4",
+      "groupName": "Kryptografický závazek a závazek na blockchainu",
+      "title": "Transakce NFT",
+      "irreversibilityNote": "Převody NFT jsou trvale zapsány na blockchainu a nelze je vrátit."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A4",
+      "groupName": "Kryptografický závazek a závazek na blockchainu",
+      "title": "Autorizace peněženky",
+      "irreversibilityNote": "Autorizace peněženky nadále umožňuje třetím stranám přístup k vašim aktivům, dokud není výslovně odvolána."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A4",
+      "groupName": "Kryptografický závazek a závazek na blockchainu",
+      "title": "Hlasování v DAO",
+      "irreversibilityNote": "Hlas na blockchainu je odesláním konečný a nelze jej změnit ani stáhnout."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Konečnost dat",
+      "group": "A4",
+      "groupName": "Kryptografický závazek a závazek na blockchainu",
+      "title": "Nasazení chytrého kontraktu",
+      "irreversibilityNote": "Nasazené kontrakty se provádějí automaticky. Chyby v kódu nelze po nasazení opravit."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B1",
+      "groupName": "Platby a převody",
+      "title": "Bankovní převod",
+      "irreversibilityNote": "Bankovní převody se zpracovávají okamžitě. Jejich vrácení vyžaduje součinnost příjemce."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B1",
+      "groupName": "Platby a převody",
+      "title": "Zahraniční převod",
+      "irreversibilityNote": "Po zpracování je obtížné zahraniční převody stornovat a mohou být spojeny s dalšími poplatky."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B1",
+      "groupName": "Platby a převody",
+      "title": "Platba kryptoměnou",
+      "irreversibilityNote": "Platby kryptoměnou jsou po potvrzení na blockchainu konečné. Neexistuje žádný mechanismus zpětného zúčtování."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B1",
+      "groupName": "Platby a převody",
+      "title": "Impulzivní nákup",
+      "irreversibilityNote": "Mnoho nákupů, zejména digitálního zboží, nelze po dokončení vrátit."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B1",
+      "groupName": "Platby a převody",
+      "title": "Aktivace předplatného",
+      "irreversibilityNote": "Účtování začíná okamžitě po aktivaci. Zrušení zastaví budoucí platby, ale aktuální období se obvykle nevrací."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B2",
+      "groupName": "Investice a pozbytí aktiv",
+      "title": "Nákup akcií nebo fondů",
+      "irreversibilityNote": "Tržní příkazy se provádějí za aktuální cenu. Skutečná cena obchodu se může lišit od té, kterou jste viděli."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B2",
+      "groupName": "Investice a pozbytí aktiv",
+      "title": "Zpeněžení aktiv",
+      "irreversibilityNote": "Prodejem se aktivum převede na peníze za aktuální tržní cenu; transakci nelze vrátit."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B2",
+      "groupName": "Investice a pozbytí aktiv",
+      "title": "Předčasné ukončení smlouvy",
+      "irreversibilityNote": "Předčasné ukončení obvykle znamená sankce a ztrátu nashromážděných výhod."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B2",
+      "groupName": "Investice a pozbytí aktiv",
+      "title": "Odkup pojistné smlouvy",
+      "irreversibilityNote": "Předčasný odkup obvykle vede ke snížené výplatě a ukončuje budoucí pojistné krytí."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B2",
+      "groupName": "Investice a pozbytí aktiv",
+      "title": "Výpověď pojistné smlouvy",
+      "irreversibilityNote": "Výpověď ukončí krytí okamžitě. Nové pojištění může vyžadovat nové posouzení rizika s vyšším pojistným."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B3",
+      "groupName": "Dlouhodobý finanční závazek",
+      "title": "Dlouhodobý závazek předplatného",
+      "irreversibilityNote": "Víceleté předplatné zafixuje platební povinnosti. Při zrušení nemusí být zbývající období vráceno."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B3",
+      "groupName": "Dlouhodobý finanční závazek",
+      "title": "Uzavření servisní smlouvy",
+      "irreversibilityNote": "Servisní smlouvy vytvářejí průběžné finanční závazky; předčasné ukončení obvykle znamená sankce."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B3",
+      "groupName": "Dlouhodobý finanční závazek",
+      "title": "Autorizace kreditní karty",
+      "irreversibilityNote": "Platby se strhávají okamžitě po autorizaci. Vyřízení reklamace trvá a není zaručeno."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Kapitálový závazek",
+      "group": "B3",
+      "groupName": "Dlouhodobý finanční závazek",
+      "title": "Nastavení automatické platby",
+      "irreversibilityNote": "Automatické platby nabývají účinnosti okamžitě. Musíte je sami sledovat a v případě potřeby zrušit."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Kontaktování bývalého partnera",
+      "irreversibilityNote": "Znovuotevření uzavřeného komunikačního kanálu mění stav vztahu. Odpověď druhého — nebo jeho mlčení — se stává nevratnou, jakmile je zpráva zobrazena."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Rozchodová zpráva",
+      "irreversibilityNote": "Odeslanou zprávu nelze vzít zpět. Příjemce ji uvidí."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Omluvná zpráva",
+      "irreversibilityNote": "Odeslaná omluva nově vymezuje vztah. Příjemce si ji vyloží po svém."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Obviňující zpráva",
+      "irreversibilityNote": "Odeslané obvinění nelze vzít zpět. Jeho dopad na vztah je okamžitý."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Výhrůžná zpráva",
+      "irreversibilityNote": "Odeslanou výhrůžku nelze stáhnout a může mít právní důsledky přesahující vztah."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C1",
+      "groupName": "Emočně vypjatá zpráva",
+      "title": "Prozrazení tajemství",
+      "irreversibilityNote": "Sdílenou zprávu nelze vzít zpět. To, že to příjemce ví, je trvalé."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C2",
+      "groupName": "Změna sociálních vztahů",
+      "title": "Zablokování někoho",
+      "irreversibilityNote": "Zablokování odebere druhé osobě možnost vás kontaktovat a může vztah trvale změnit."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C2",
+      "groupName": "Změna sociálních vztahů",
+      "title": "Opuštění skupiny",
+      "irreversibilityNote": "Opuštěním skupiny ztratíte přístup k její historii a ostatní členové to mohou vnímat jako sociální rozchod."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C2",
+      "groupName": "Změna sociálních vztahů",
+      "title": "Zrušení sledování nebo odebrání z přátel",
+      "irreversibilityNote": "Druhá osoba si toho může všimnout a sociální vztah mezi vámi se může změnit."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C2",
+      "groupName": "Změna sociálních vztahů",
+      "title": "Změna stavu vztahu",
+      "irreversibilityNote": "Veřejná změna stavu vztahu upozorní vaši síť kontaktů a změní, jak vás ostatní vnímají."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C2",
+      "groupName": "Změna sociálních vztahů",
+      "title": "Veřejné přiznání nebo prohlášení",
+      "irreversibilityNote": "Veřejné prohlášení je viditelné okamžitě a po zhlédnutí jej nelze zcela stáhnout."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C3",
+      "groupName": "Změna digitální identity",
+      "title": "Změna uživatelského nebo zobrazovaného jména",
+      "irreversibilityNote": "Změna názvu účtu přeruší propojení s dřívějšími záznamy a může zmást lidi, kteří vás znají."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C3",
+      "groupName": "Změna digitální identity",
+      "title": "Smazání účtu na sociální síti",
+      "irreversibilityNote": "Smazáním účtu zanikne vaše přítomnost i sledující. Lhůta pro obnovení je krátká nebo žádná."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C3",
+      "groupName": "Změna digitální identity",
+      "title": "Odstranění profilu na LinkedIn",
+      "irreversibilityNote": "Odstraněním profesního profilu se smaže vaše veřejná profesní historie a kontakty v síti."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C3",
+      "groupName": "Změna digitální identity",
+      "title": "Smazání profilu v seznamovací aplikaci",
+      "irreversibilityNote": "Smazáním profilu se obvykle smaže i historie shod a konverzace, které nelze obnovit."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Přenos identity",
+      "group": "C3",
+      "groupName": "Změna digitální identity",
+      "title": "Přepnutí účtu z veřejného na soukromý",
+      "irreversibilityNote": "Nastavení účtu jako soukromého jej okamžitě odstraní z veřejného vyhledávání a může snížit dosah, který už nepůjde získat zpět."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D1",
+      "groupName": "Elektronický podpis",
+      "title": "Podpis NDA",
+      "irreversibilityNote": "Podpisem NDA vznikají okamžikem podpisu právně vymahatelné povinnosti mlčenlivosti."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D1",
+      "groupName": "Elektronický podpis",
+      "title": "Podpis smlouvy",
+      "irreversibilityNote": "Po podpisu jste vázáni smluvními podmínkami. Ukončení smlouvy vyžaduje souhlas druhé strany nebo právní řízení."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D1",
+      "groupName": "Elektronický podpis",
+      "title": "Podpis dohody o mlčenlivosti",
+      "irreversibilityNote": "Podpisem vznikají okamžité a neodvolatelné povinnosti mlčenlivosti."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D1",
+      "groupName": "Elektronický podpis",
+      "title": "Podpis konkurenční doložky",
+      "irreversibilityNote": "Podpis konkurenční doložky omezuje vaše budoucí pracovní příležitosti po stanovenou dobu."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D2",
+      "groupName": "Podání právních dokumentů",
+      "title": "Podání daňového přiznání",
+      "irreversibilityNote": "Podané přiznání vytváří úřední záznam. Opravy vyžadují formální postup."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D2",
+      "groupName": "Podání právních dokumentů",
+      "title": "Založení společnosti",
+      "irreversibilityNote": "Založením společnosti vzniká právnická osoba s povinnostmi. Zrušení je samostatný formální postup."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D2",
+      "groupName": "Podání právních dokumentů",
+      "title": "Přihláška ochranné známky",
+      "irreversibilityNote": "Přihláška se zapisuje do veřejného rejstříku a je spojena s poplatky bez ohledu na výsledek."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D2",
+      "groupName": "Podání právních dokumentů",
+      "title": "Patentová přihláška",
+      "irreversibilityNote": "Patentová přihláška po 18 měsících veřejně zpřístupní váš vynález a nelze ji vzít zpět."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D3",
+      "groupName": "Soudní spory a oznámení",
+      "title": "Podání žaloby",
+      "irreversibilityNote": "Podání žaloby zahajuje formální řízení; odstoupit v polovině je obtížné a nákladné."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D3",
+      "groupName": "Soudní spory a oznámení",
+      "title": "Nahlášení účtu nebo obsahu",
+      "irreversibilityNote": "Odeslané nahlášení spustí na platformě kontrolní proces, který probíhá nezávisle na vás."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D3",
+      "groupName": "Soudní spory a oznámení",
+      "title": "Formální stížnost na společnost",
+      "irreversibilityNote": "Formální stížnost vytváří záznam a spouští postupy, které se týkají druhé strany."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Právní závaznost",
+      "group": "D3",
+      "groupName": "Soudní spory a oznámení",
+      "title": "Podání svědecké výpovědi nebo formálního prohlášení",
+      "irreversibilityNote": "Podaná výpověď se stává součástí úředního spisu; opravy vyžadují formální postup."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E1",
+      "groupName": "Informovaný souhlas",
+      "title": "Podpis souhlasu s operací",
+      "irreversibilityNote": "Podpisem souhlasu s operací povolujete zákrok s fyzickými důsledky, které nelze zcela zvrátit."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E1",
+      "groupName": "Informovaný souhlas",
+      "title": "Povolení ke sdílení zdravotních údajů",
+      "irreversibilityNote": "Zdravotní údaje sdílené s příjemcem nelze od tohoto příjemce vzít zpět."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E1",
+      "groupName": "Informovaný souhlas",
+      "title": "Nahrání diagnostické zprávy",
+      "irreversibilityNote": "Nahrané zdravotní záznamy se dostanou do systémů, ze kterých je možná nebudete moci zcela odstranit."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E2",
+      "groupName": "Dlouhodobý zdravotní závazek",
+      "title": "Zahájení léčby",
+      "irreversibilityNote": "Zahájení léčby vytváří zdravotní záznam a může mít fyziologické účinky, které se v čase kumulují."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E2",
+      "groupName": "Dlouhodobý zdravotní závazek",
+      "title": "Přerušení léčby",
+      "irreversibilityNote": "Přerušení léčby může mít zdravotní důsledky. Záznam o přerušení se stává součástí vaší zdravotní historie."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Zdravotní závazek",
+      "group": "E2",
+      "groupName": "Dlouhodobý zdravotní závazek",
+      "title": "Registrace jako dárce orgánů",
+      "irreversibilityNote": "Registrace dárce je formální záznam. Její zrušení vyžaduje výslovný postup odvolání."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F1",
+      "groupName": "Autorizace agentů AI",
+      "title": "Udělení nákupního oprávnění AI",
+      "irreversibilityNote": "Jakmile je agent AI oprávněn nakupovat vaším jménem, mohou transakce probíhat bez vašeho dalšího potvrzení."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F1",
+      "groupName": "Autorizace agentů AI",
+      "title": "Udělení oprávnění AI publikovat na sociálních sítích",
+      "irreversibilityNote": "Obsah, který agent AI zveřejní vaším jménem, je veřejný pod vaším jménem a nelze jej předem zkontrolovat."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F1",
+      "groupName": "Autorizace agentů AI",
+      "title": "Zapnutí automatizovaného obchodování",
+      "irreversibilityNote": "Automatizované obchodování běží nepřetržitě a nevyžaduje vaše potvrzení u každé transakce."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F2",
+      "groupName": "Digitální odkaz",
+      "title": "Určení dědického kontaktu",
+      "irreversibilityNote": "Určený dědický kontakt bude mít po vaší smrti přístup k vaší digitální přítomnosti."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F2",
+      "groupName": "Digitální odkaz",
+      "title": "Sepsání digitální závěti",
+      "irreversibilityNote": "Digitální závěť určuje, co se stane s vašimi účty po vaší smrti. Změna vyžaduje sepsání nového dokumentu."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F2",
+      "groupName": "Digitální odkaz",
+      "title": "Určení dědice účtu",
+      "irreversibilityNote": "Určením dědice účtu přechází kontrola nad vašimi aktivy na jinou osobu, jakmile jsou splněny stanovené podmínky."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F3",
+      "groupName": "Biometrické propojení",
+      "title": "Propojení rozpoznávání obličeje",
+      "irreversibilityNote": "Biometrické údaje propojené s účtem nelze po registraci zcela vymazat ze všech systémů."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F3",
+      "groupName": "Biometrické propojení",
+      "title": "Registrace k trvalému ověřování totožnosti",
+      "irreversibilityNote": "Trvalé propojení totožnosti spojuje vaši fyzickou totožnost s digitálním systémem a je obtížné jej zrušit."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F4",
+      "groupName": "AI společník a vztah",
+      "title": "Smazání AI společníka",
+      "irreversibilityNote": "Smazáním AI společníka se odstraní celá historie konverzací i porozumění vám, které si vytvořil."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F4",
+      "groupName": "AI společník a vztah",
+      "title": "Sdílení citlivých osobních údajů se systémem AI",
+      "irreversibilityNote": "Údaje sdílené se systémem AI mohou být použity k trénování a nelze je zcela vzít zpět."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F4",
+      "groupName": "AI společník a vztah",
+      "title": "Udělení přístupu agentovi AI k osobním účtům",
+      "irreversibilityNote": "Jakmile má agent AI přístup k účtu, může jednat vaším jménem ve všech propojených službách."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F5",
+      "groupName": "Závazek vůči autonomním systémům",
+      "title": "Nasazení autonomního agenta",
+      "irreversibilityNote": "Nasazený autonomní agent začne jednat samostatně. Jeho kroky může být obtížné dohledat nebo vrátit."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Vznikající autonomie",
+      "group": "F5",
+      "groupName": "Závazek vůči autonomním systémům",
+      "title": "Nevratný převod vlastnictví digitálního aktiva",
+      "irreversibilityNote": "Vlastnictví digitálního aktiva převedené na blockchainu je trvalé; vrátit jej může jen sám příjemce z vlastní iniciativy."
+    }
+  ]
+}

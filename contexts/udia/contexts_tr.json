@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "tr",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Hesabın silinmesi",
+      "irreversibilityNote": "Hesap silindikten sonra ilişkili verilerin hiçbiri kurtarılamaz."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Bulut verilerinin temizlenmesi",
+      "irreversibilityNote": "Bu şekilde temizlenen bulut verileri ayrı bir yedek olmadan geri yüklenemez."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Sohbet geçmişinin silinmesi",
+      "irreversibilityNote": "Bir platformdan kaldırılan konuşma geçmişi kurtarılamaz."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Fotoğraf veya dosyaların silinmesi",
+      "irreversibilityNote": "Yedeği olmadan silinen dosyalar kalıcı olarak kaybolur ve geri getirilemez."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Yedeğin kaldırılması",
+      "irreversibilityNote": "Bir yedeği silmek, içindeki verileri kurtarmanın tek yolunu ortadan kaldırır."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A1",
+      "groupName": "Kalıcı silme",
+      "title": "Blokzincir anahtarının imha edilmesi",
+      "irreversibilityNote": "Özel anahtar imha edildiğinde, kontrol ettiği tüm varlıklar veya kayıtlar kalıcı olarak erişilemez hâle gelir."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A2",
+      "groupName": "Geri alınamaz yayın",
+      "title": "Herkese açık gönderi",
+      "irreversibilityNote": "Sonradan silinse bile, herkese açık içerik çoktan görülmüş, paylaşılmış veya arşivlenmiş olabilir."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A2",
+      "groupName": "Geri alınamaz yayın",
+      "title": "Herkese açık yorum",
+      "irreversibilityNote": "Herkese açık platformlardaki yorumlar silinmeden önce ekran görüntüsüyle kaydedilmiş olabilir."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A2",
+      "groupName": "Geri alınamaz yayın",
+      "title": "Video yükleme",
+      "irreversibilityNote": "Yüklenen bir video izlenebilir ve indirilebilir; silinmeden önceki yayılması sizin kontrolünüz dışındadır."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A2",
+      "groupName": "Geri alınamaz yayın",
+      "title": "Hikâye veya reels paylaşma",
+      "irreversibilityNote": "Kısa içerik anında yayılır ve süresi dolmadan başkaları tarafından kaydedilebilir."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A2",
+      "groupName": "Geri alınamaz yayın",
+      "title": "Anonim bildirim gönderme",
+      "irreversibilityNote": "Gönderilen anonim bildirim, geri çekemeyeceğiniz ve etkileyemeyeceğiniz süreçleri başlatır."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A3",
+      "groupName": "Gönderim sonrası değiştirilemezlik",
+      "title": "Resmî form sunma",
+      "irreversibilityNote": "Resmî sunumlar resmî kayıt oluşturur; düzeltme ayrı bir süreç gerektirir."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A3",
+      "groupName": "Gönderim sonrası değiştirilemezlik",
+      "title": "İş başvurusu gönderme",
+      "irreversibilityNote": "Gönderilen başvuru anında alıcıya ulaşır; geri çekmek için alıcıyla sizin iletişime geçmeniz gerekir."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A3",
+      "groupName": "Gönderim sonrası değiştirilemezlik",
+      "title": "Başvuru belgelerini sunma",
+      "irreversibilityNote": "Sunulan belgeler, sizden başka bir onay beklemeden ilerleyen bir inceleme sürecine girer."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A3",
+      "groupName": "Gönderim sonrası değiştirilemezlik",
+      "title": "Kaydı tamamlama",
+      "irreversibilityNote": "Kaydı tamamlamak bir kayıt oluşturur ve sonraki yükümlülük veya taahhütlere yol açabilir."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A3",
+      "groupName": "Gönderim sonrası değiştirilemezlik",
+      "title": "Puan veya değerlendirme yayımlama",
+      "irreversibilityNote": "Herkese açık değerlendirmeler hemen görünür olur ve siz düzenleyemeden başkalarını etkileyebilir."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A4",
+      "groupName": "Kriptografik ve blokzincir taahhüdü",
+      "title": "Kripto para transferi",
+      "irreversibilityNote": "Blokzincir işlemleri geri alınamaz. Yanlış adrese gönderilen fonlar kurtarılamaz."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A4",
+      "groupName": "Kriptografik ve blokzincir taahhüdü",
+      "title": "NFT işlemi",
+      "irreversibilityNote": "NFT transferleri blokzincire kalıcı olarak kaydedilir ve geri alınamaz."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A4",
+      "groupName": "Kriptografik ve blokzincir taahhüdü",
+      "title": "Cüzdan yetkilendirmesi",
+      "irreversibilityNote": "Cüzdan yetkilendirmesi, açıkça iptal edilene kadar üçüncü tarafların varlıklarınıza erişmesine izin vermeye devam eder."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A4",
+      "groupName": "Kriptografik ve blokzincir taahhüdü",
+      "title": "DAO oylaması",
+      "irreversibilityNote": "Zincir üstü oy gönderildiği anda kesindir; değiştirilemez ve geri çekilemez."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Verinin kesinliği",
+      "group": "A4",
+      "groupName": "Kriptografik ve blokzincir taahhüdü",
+      "title": "Akıllı sözleşme dağıtımı",
+      "irreversibilityNote": "Dağıtılan sözleşmeler otomatik olarak çalışır. Koddaki hatalar dağıtımdan sonra düzeltilemez."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B1",
+      "groupName": "Ödemeler ve transferler",
+      "title": "Banka havalesi",
+      "irreversibilityNote": "Banka havaleleri anında işlenir. Geri almak alıcının iş birliğini gerektirir."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B1",
+      "groupName": "Ödemeler ve transferler",
+      "title": "Uluslararası havale",
+      "irreversibilityNote": "İşlendikten sonra uluslararası havaleleri geri çağırmak zordur ve ek ücretlere yol açabilir."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B1",
+      "groupName": "Ödemeler ve transferler",
+      "title": "Kripto para ile ödeme",
+      "irreversibilityNote": "Kripto para ödemeleri zincir üstünde onaylandıktan sonra kesindir. Ters ibraz mekanizması yoktur."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B1",
+      "groupName": "Ödemeler ve transferler",
+      "title": "Dürtüsel satın alma",
+      "irreversibilityNote": "Pek çok satın alma, özellikle dijital ürünler, tamamlandıktan sonra iade edilmez."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B1",
+      "groupName": "Ödemeler ve transferler",
+      "title": "Abonelik etkinleştirme",
+      "irreversibilityNote": "Ücretlendirme etkinleştirme anında başlar. İptal gelecekteki ödemeleri durdurur, ancak mevcut dönem genellikle iade edilmez."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B2",
+      "groupName": "Yatırım ve varlık elden çıkarma",
+      "title": "Hisse senedi veya fon satın alma",
+      "irreversibilityNote": "Piyasa emirleri güncel fiyattan gerçekleşir. Gerçek işlem fiyatı gördüğünüz fiyattan farklı olabilir."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B2",
+      "groupName": "Yatırım ve varlık elden çıkarma",
+      "title": "Varlıkları nakde çevirme",
+      "irreversibilityNote": "Bir varlığı satmak onu güncel piyasa fiyatından paraya dönüştürür; işlem geri alınamaz."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B2",
+      "groupName": "Yatırım ve varlık elden çıkarma",
+      "title": "Sözleşmenin erken feshi",
+      "irreversibilityNote": "Erken fesih genellikle cezalara ve birikmiş avantajların kaybına yol açar."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B2",
+      "groupName": "Yatırım ve varlık elden çıkarma",
+      "title": "Sigorta poliçesinin iştirası",
+      "irreversibilityNote": "Erken iştira genellikle daha düşük bir ödemeyle sonuçlanır ve gelecekteki teminatı sona erdirir."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B2",
+      "groupName": "Yatırım ve varlık elden çıkarma",
+      "title": "Sigorta poliçesinin iptali",
+      "irreversibilityNote": "İptal teminatı derhal sona erdirir. Yeniden sigortalanmak, daha yüksek primlerle yeni bir risk değerlendirmesi gerektirebilir."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B3",
+      "groupName": "Uzun vadeli finansal taahhüt",
+      "title": "Uzun vadeli abonelik taahhüdü",
+      "irreversibilityNote": "Çok yıllık abonelikler ödeme yükümlülüklerini sabitler. İptal hâlinde kalan dönem iade edilmeyebilir."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B3",
+      "groupName": "Uzun vadeli finansal taahhüt",
+      "title": "Hizmet sözleşmesi satın alma",
+      "irreversibilityNote": "Hizmet sözleşmeleri süregelen mali yükümlülükler doğurur; erken çıkış genellikle cezaya yol açar."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B3",
+      "groupName": "Uzun vadeli finansal taahhüt",
+      "title": "Kredi kartı yetkilendirmesi",
+      "irreversibilityNote": "Tahsilat yetkilendirme anında gerçekleşir. Bir itirazın çözümü zaman alır ve garanti değildir."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Sermaye taahhüdü",
+      "group": "B3",
+      "groupName": "Uzun vadeli finansal taahhüt",
+      "title": "Otomatik ödeme talimatı",
+      "irreversibilityNote": "Otomatik ödemeler hemen yürürlüğe girer. Bunları kendiniz takip etmeli ve gerektiğinde iptal etmelisiniz."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Eski sevgiliyle iletişime geçme",
+      "irreversibilityNote": "Kapanmış bir iletişim kanalını yeniden açmak ilişkinin durumunu değiştirir. Karşı tarafın yanıtı — ya da sessizliği — mesaj görüldüğü anda geri alınamaz hâle gelir."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Ayrılık mesajı",
+      "irreversibilityNote": "Gönderilen bir mesaj geri alınamaz. Alıcı onu görecektir."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Özür mesajı",
+      "irreversibilityNote": "Gönderilen bir özür ilişkiyi yeniden tanımlar. Alıcı onu kendi bildiği gibi yorumlayacaktır."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Suçlama mesajı",
+      "irreversibilityNote": "Gönderilen bir suçlama geri alınamaz. İlişki üzerindeki etkisi anlıktır."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Tehdit mesajı",
+      "irreversibilityNote": "Gönderilen bir tehdit geri çekilemez ve ilişkinin ötesine geçen hukuki sonuçlar doğurabilir."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C1",
+      "groupName": "Duygusal mesaj",
+      "title": "Bir sırrı açıklama",
+      "irreversibilityNote": "Paylaşılan bir mesaj geri alınamaz. Alıcının bunu bilmesi kalıcıdır."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C2",
+      "groupName": "Sosyal ilişkilerde değişiklik",
+      "title": "Birini engelleme",
+      "irreversibilityNote": "Engellemek, karşı tarafın sizinle iletişim kurma imkânını ortadan kaldırır ve ilişkiyi kalıcı olarak değiştirebilir."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C2",
+      "groupName": "Sosyal ilişkilerde değişiklik",
+      "title": "Bir gruptan ayrılma",
+      "irreversibilityNote": "Gruptan ayrılmak, grup geçmişine erişiminizi kaldırır ve diğer üyelerce sosyal bir kopuş olarak algılanabilir."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C2",
+      "groupName": "Sosyal ilişkilerde değişiklik",
+      "title": "Takipten çıkma veya arkadaşlıktan çıkarma",
+      "irreversibilityNote": "Karşı taraf bunu fark edebilir ve aranızdaki sosyal ilişki değişebilir."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C2",
+      "groupName": "Sosyal ilişkilerde değişiklik",
+      "title": "İlişki durumunu değiştirme",
+      "irreversibilityNote": "İlişki durumunu herkese açık olarak değiştirmek çevrenizi bilgilendirir ve başkalarının sizi nasıl algıladığını değiştirir."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C2",
+      "groupName": "Sosyal ilişkilerde değişiklik",
+      "title": "Herkese açık itiraf veya açıklama",
+      "irreversibilityNote": "Herkese açık bir açıklama hemen görünür olur ve görüldükten sonra tamamen geri çekilemez."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C3",
+      "groupName": "Dijital kimlik değişikliği",
+      "title": "Kullanıcı adını veya görünen adı değiştirme",
+      "irreversibilityNote": "Hesap adını değiştirmek geçmiş izlerle bağlantıyı koparır ve sizi tanıyan kişileri şaşırtabilir."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C3",
+      "groupName": "Dijital kimlik değişikliği",
+      "title": "Sosyal medya hesabını silme",
+      "irreversibilityNote": "Hesabı silmek varlığınızı ve takipçilerinizi ortadan kaldırır. Kurtarma süresi kısadır veya hiç yoktur."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C3",
+      "groupName": "Dijital kimlik değişikliği",
+      "title": "LinkedIn profilini kaldırma",
+      "irreversibilityNote": "Profesyonel profili kaldırmak, herkese açık kariyer geçmişinizi ve ağ bağlantılarınızı siler."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C3",
+      "groupName": "Dijital kimlik değişikliği",
+      "title": "Flört uygulaması profilini silme",
+      "irreversibilityNote": "Profili silmek genellikle eşleşme geçmişini ve konuşmaları da siler; bunlar geri yüklenemez."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Kimlik devri",
+      "group": "C3",
+      "groupName": "Dijital kimlik değişikliği",
+      "title": "Hesabı herkese açıktan gizliye çevirme",
+      "irreversibilityNote": "Hesabı gizliye çevirmek onu anında herkese açık aramalardan kaldırır ve geri kazanılamayacak bir erişimi azaltabilir."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D1",
+      "groupName": "Elektronik imza",
+      "title": "NDA imzalama",
+      "irreversibilityNote": "NDA imzalamak, imza anında hukuken bağlayıcı gizlilik yükümlülükleri doğurur."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D1",
+      "groupName": "Elektronik imza",
+      "title": "Sözleşme imzalama",
+      "irreversibilityNote": "İmzaladıktan sonra sözleşme şartlarıyla bağlı olursunuz. Sona erdirmek için karşı tarafın onayı veya hukuki bir süreç gerekir."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D1",
+      "groupName": "Elektronik imza",
+      "title": "Gizlilik sözleşmesi imzalama",
+      "irreversibilityNote": "İmza, anında ve geri alınamaz gizlilik yükümlülükleri doğurur."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D1",
+      "groupName": "Elektronik imza",
+      "title": "Rekabet yasağı maddesi imzalama",
+      "irreversibilityNote": "Rekabet yasağı maddesini imzalamak, belirlenen süre boyunca gelecekteki iş olanaklarınızı kısıtlar."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D2",
+      "groupName": "Hukuki belge sunumu",
+      "title": "Vergi beyannamesi verme",
+      "irreversibilityNote": "Verilen beyanname resmî bir kayıt oluşturur. Düzeltme resmî bir süreç gerektirir."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D2",
+      "groupName": "Hukuki belge sunumu",
+      "title": "Şirket kuruluşu",
+      "irreversibilityNote": "Şirket kurmak, yükümlülükleri olan bir tüzel kişilik oluşturur. Tasfiye ayrı bir resmî süreçtir."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D2",
+      "groupName": "Hukuki belge sunumu",
+      "title": "Marka tescil başvurusu",
+      "irreversibilityNote": "Başvuru kamuya açık sicile girer ve sonuçtan bağımsız olarak ücret doğurur."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D2",
+      "groupName": "Hukuki belge sunumu",
+      "title": "Patent başvurusu",
+      "irreversibilityNote": "Patent başvurusu buluşunuzu 18 ay sonra kamuya açıklar ve geri çekilemez."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D3",
+      "groupName": "Dava ve bildirimler",
+      "title": "Dava açma",
+      "irreversibilityNote": "Dava açmak resmî bir süreç başlatır; yarı yolda vazgeçmek zor ve masraflıdır."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D3",
+      "groupName": "Dava ve bildirimler",
+      "title": "Hesap veya içerik şikâyet etme",
+      "irreversibilityNote": "Gönderilen şikâyet, platformda sizden bağımsız ilerleyen bir inceleme süreci başlatır."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D3",
+      "groupName": "Dava ve bildirimler",
+      "title": "Bir şirkete karşı resmî şikâyet",
+      "irreversibilityNote": "Resmî şikâyet bir kayıt oluşturur ve karşı tarafı etkileyen süreçleri başlatır."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Hukuki bağlayıcılık",
+      "group": "D3",
+      "groupName": "Dava ve bildirimler",
+      "title": "Tanık beyanı veya resmî ifade sunma",
+      "irreversibilityNote": "Sunulan ifade resmî dosyanın parçası olur; düzeltme resmî bir süreç gerektirir."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E1",
+      "groupName": "Tıbbi onam",
+      "title": "Ameliyat onam formunu imzalama",
+      "irreversibilityNote": "Ameliyat onam formunu imzalamak, tamamen geri döndürülemeyecek fiziksel sonuçları olan bir müdahaleye izin verir."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E1",
+      "groupName": "Tıbbi onam",
+      "title": "Tıbbi verilerin paylaşımına izin verme",
+      "irreversibilityNote": "Bir alıcıyla paylaşılan tıbbi veriler o alıcıdan geri alınamaz."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E1",
+      "groupName": "Tıbbi onam",
+      "title": "Tanı raporu yükleme",
+      "irreversibilityNote": "Yüklenen sağlık kayıtları, tamamen kaldıramayabileceğiniz sistemlere girer."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E2",
+      "groupName": "Uzun vadeli sağlık taahhüdü",
+      "title": "Tedaviye başlama",
+      "irreversibilityNote": "Tedaviye başlamak tıbbi kayıt oluşturur ve zamanla birikebilen fizyolojik etkileri olabilir."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E2",
+      "groupName": "Uzun vadeli sağlık taahhüdü",
+      "title": "Tedaviyi bırakma",
+      "irreversibilityNote": "Tedaviyi bırakmak tıbbi sonuçlar doğurabilir. Kesintinin kaydı sağlık geçmişinizin parçası olur."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Tıbbi taahhüt",
+      "group": "E2",
+      "groupName": "Uzun vadeli sağlık taahhüdü",
+      "title": "Organ bağışçısı olarak kayıt",
+      "irreversibilityNote": "Bağışçı kaydı resmî bir kayıttır. İptali açık bir geri çekme süreci gerektirir."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F1",
+      "groupName": "Yapay zekâ ajanlarına yetki verme",
+      "title": "Yapay zekâya satın alma yetkisi verme",
+      "irreversibilityNote": "Bir yapay zekâ ajanı sizin adınıza satın alma yetkisi aldığında, işlemler sizden başka bir onay alınmadan gerçekleşebilir."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F1",
+      "groupName": "Yapay zekâ ajanlarına yetki verme",
+      "title": "Yapay zekâya sosyal medyada paylaşım izni verme",
+      "irreversibilityNote": "Bir yapay zekâ ajanının sizin adınıza paylaştığı içerik sizin adınızla herkese açık olur ve önceden incelenemez."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F1",
+      "groupName": "Yapay zekâ ajanlarına yetki verme",
+      "title": "Otomatik alım satımı etkinleştirme",
+      "irreversibilityNote": "Otomatik alım satım, her işlem için onayınızı gerektirmeden sürekli çalışır."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F2",
+      "groupName": "Dijital miras",
+      "title": "Miras kişisi belirleme",
+      "irreversibilityNote": "Belirlenen miras kişisi, ölümünüzden sonra dijital varlığınıza erişebilecektir."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F2",
+      "groupName": "Dijital miras",
+      "title": "Dijital vasiyet hazırlama",
+      "irreversibilityNote": "Dijital vasiyet, ölümünüzden sonra hesaplarınıza ne olacağını belirler. Değiştirmek için yeni bir belge hazırlamak gerekir."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F2",
+      "groupName": "Dijital miras",
+      "title": "Hesap varisi belirleme",
+      "irreversibilityNote": "Hesap varisi belirlemek, öngörülen koşullar gerçekleştiğinde varlıklarınızın kontrolünü başka birine devreder."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F3",
+      "groupName": "Biyometrik bağlantı",
+      "title": "Yüz tanımayı bağlama",
+      "irreversibilityNote": "Bir hesaba bağlanan biyometrik veriler, kayıttan sonra tüm sistemlerden tamamen silinemez."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F3",
+      "groupName": "Biyometrik bağlantı",
+      "title": "Kalıcı kimlik doğrulamaya kaydolma",
+      "irreversibilityNote": "Kalıcı kimlik bağlantısı fiziksel kimliğinizi dijital bir sisteme bağlar ve iptal etmesi zordur."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F4",
+      "groupName": "Yapay zekâ arkadaşı ve ilişki",
+      "title": "Yapay zekâ arkadaşını silme",
+      "irreversibilityNote": "Bir yapay zekâ arkadaşını silmek, tüm konuşma geçmişini ve sizin hakkınızda biriktirdiği anlayışı ortadan kaldırır."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F4",
+      "groupName": "Yapay zekâ arkadaşı ve ilişki",
+      "title": "Hassas kişisel verileri bir yapay zekâ sistemiyle paylaşma",
+      "irreversibilityNote": "Bir yapay zekâ sistemiyle paylaşılan veriler eğitim için kullanılabilir ve tamamen geri alınamaz."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F4",
+      "groupName": "Yapay zekâ arkadaşı ve ilişki",
+      "title": "Yapay zekâ ajanına kişisel hesaplara erişim verme",
+      "irreversibilityNote": "Bir yapay zekâ ajanı hesaba eriştiğinde, bağlı tüm hizmetlerde sizin adınıza işlem yapabilir."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F5",
+      "groupName": "Otonom sistemlere taahhüt",
+      "title": "Otonom ajan dağıtma",
+      "irreversibilityNote": "Dağıtılan otonom ajan bağımsız olarak hareket etmeye başlar. Eylemlerini izlemek veya geri almak zor olabilir."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Ortaya çıkan özerklik",
+      "group": "F5",
+      "groupName": "Otonom sistemlere taahhüt",
+      "title": "Dijital varlık mülkiyetinin geri alınamaz devri",
+      "irreversibilityNote": "Blokzincirde devredilen dijital varlık mülkiyeti kalıcıdır; ancak alıcı kendi isteğiyle geri verebilir."
+    }
+  ]
+}

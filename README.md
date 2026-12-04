@@ -8,6 +8,8 @@ Specification license: CC BY 4.0 | Applications: all rights reserved
 
 **Standard site (canonical spec-ID anchors for 82 UDIA and 90 WSCA contexts):** https://thegap-framework.github.io/thegap-framework/
 
+**Context files in 16 more languages:** [`contexts/`](contexts/) — translations of the specification fields; the English JSON files remain normative.
+
 ---
 
 ## The Structural Problem

@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "pt-BR",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Exclusão de conta",
+      "irreversibilityNote": "Depois que a conta é excluída, nenhum dos dados associados pode ser recuperado."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Apagamento de dados na nuvem",
+      "irreversibilityNote": "Dados na nuvem apagados dessa forma não podem ser restaurados sem um backup separado."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Exclusão do histórico de conversas",
+      "irreversibilityNote": "Históricos de conversas removidos de uma plataforma não podem ser recuperados."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Exclusão de fotos ou arquivos",
+      "irreversibilityNote": "Arquivos excluídos sem backup são perdidos permanentemente e não podem ser recuperados."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Remoção de um backup",
+      "irreversibilityNote": "Excluir um backup remove o único caminho de recuperação dos dados que ele contém."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A1",
+      "groupName": "Exclusão permanente",
+      "title": "Destruição de uma chave de blockchain",
+      "irreversibilityNote": "Depois que uma chave privada é destruída, todos os ativos ou registros que ela controla ficam permanentemente inacessíveis."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A2",
+      "groupName": "Publicação irreversível",
+      "title": "Publicação pública",
+      "irreversibilityNote": "Mesmo que seja excluído depois, um conteúdo público pode já ter sido visto, compartilhado ou arquivado."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A2",
+      "groupName": "Publicação irreversível",
+      "title": "Comentário público",
+      "irreversibilityNote": "Comentários em plataformas públicas podem ter sido capturados em tela antes da exclusão."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A2",
+      "groupName": "Publicação irreversível",
+      "title": "Envio de vídeo",
+      "irreversibilityNote": "Depois de enviado, um vídeo pode ser assistido e baixado; sua circulação antes da exclusão foge ao seu controle."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A2",
+      "groupName": "Publicação irreversível",
+      "title": "Publicação de stories ou reels",
+      "irreversibilityNote": "Conteúdos curtos se espalham imediatamente e podem ser salvos por outras pessoas antes de expirarem."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A2",
+      "groupName": "Publicação irreversível",
+      "title": "Envio de denúncia anônima",
+      "irreversibilityNote": "Depois de enviada, uma denúncia anônima dá início a procedimentos que você não pode retirar nem influenciar."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A3",
+      "groupName": "Imutabilidade após o envio",
+      "title": "Envio de formulário administrativo",
+      "irreversibilityNote": "Envios oficiais geram registros formais; corrigi-los exige um procedimento separado."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A3",
+      "groupName": "Imutabilidade após o envio",
+      "title": "Envio de candidatura",
+      "irreversibilityNote": "Uma candidatura enviada é recebida imediatamente; retirá-la exige que você entre em contato com o destinatário."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A3",
+      "groupName": "Imutabilidade após o envio",
+      "title": "Envio de documentos de solicitação",
+      "irreversibilityNote": "Os documentos enviados entram em um processo de análise que segue sem nova confirmação sua."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A3",
+      "groupName": "Imutabilidade após o envio",
+      "title": "Conclusão de cadastro",
+      "irreversibilityNote": "Concluir um cadastro cria um registro e pode gerar obrigações ou compromissos posteriores."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A3",
+      "groupName": "Imutabilidade após o envio",
+      "title": "Publicação de nota ou avaliação",
+      "irreversibilityNote": "Avaliações públicas ficam visíveis imediatamente e podem influenciar outras pessoas antes que você consiga editá-las."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A4",
+      "groupName": "Compromisso criptográfico e blockchain",
+      "title": "Transferência de criptomoeda",
+      "irreversibilityNote": "Transações em blockchain não podem ser revertidas. Fundos enviados para o endereço errado não podem ser recuperados."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A4",
+      "groupName": "Compromisso criptográfico e blockchain",
+      "title": "Transação de NFT",
+      "irreversibilityNote": "Transferências de NFT ficam registradas permanentemente na blockchain e não podem ser revertidas."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A4",
+      "groupName": "Compromisso criptográfico e blockchain",
+      "title": "Autorização de carteira",
+      "irreversibilityNote": "Uma autorização de carteira continua permitindo que terceiros acessem seus ativos até ser revogada explicitamente."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A4",
+      "groupName": "Compromisso criptográfico e blockchain",
+      "title": "Votação em DAO",
+      "irreversibilityNote": "Um voto on-chain é definitivo no momento do envio e não pode ser alterado nem retirado."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Definitividade dos dados",
+      "group": "A4",
+      "groupName": "Compromisso criptográfico e blockchain",
+      "title": "Implantação de contrato inteligente",
+      "irreversibilityNote": "Contratos implantados são executados automaticamente. Erros no código não podem ser corrigidos após a implantação."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B1",
+      "groupName": "Pagamentos e transferências",
+      "title": "Transferência bancária",
+      "irreversibilityNote": "Transferências bancárias são processadas imediatamente. Revertê-las exige a cooperação do destinatário."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B1",
+      "groupName": "Pagamentos e transferências",
+      "title": "Transferência internacional",
+      "irreversibilityNote": "Depois de processadas, transferências internacionais são difíceis de recuperar e podem gerar tarifas adicionais."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B1",
+      "groupName": "Pagamentos e transferências",
+      "title": "Pagamento com criptomoeda",
+      "irreversibilityNote": "Pagamentos com criptomoeda são definitivos após a confirmação on-chain. Não existe mecanismo de estorno."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B1",
+      "groupName": "Pagamentos e transferências",
+      "title": "Compra por impulso",
+      "irreversibilityNote": "Muitas compras, especialmente de bens digitais, não são reembolsáveis depois de concluídas."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B1",
+      "groupName": "Pagamentos e transferências",
+      "title": "Ativação de assinatura",
+      "irreversibilityNote": "A cobrança começa imediatamente na ativação. O cancelamento interrompe cobranças futuras, mas normalmente o período atual não é reembolsado."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B2",
+      "groupName": "Investimento e alienação de ativos",
+      "title": "Compra de ações ou fundos",
+      "irreversibilityNote": "Ordens a mercado são executadas ao preço atual. O preço efetivo da transação pode ser diferente do que você viu."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B2",
+      "groupName": "Investimento e alienação de ativos",
+      "title": "Liquidação de ativos",
+      "irreversibilityNote": "Vender um ativo o converte em dinheiro ao preço de mercado atual; a transação não pode ser desfeita."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B2",
+      "groupName": "Investimento e alienação de ativos",
+      "title": "Rescisão antecipada de contrato",
+      "irreversibilityNote": "A rescisão antecipada normalmente gera multas e a perda de benefícios acumulados."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B2",
+      "groupName": "Investimento e alienação de ativos",
+      "title": "Resgate de apólice de seguro",
+      "irreversibilityNote": "O resgate antecipado normalmente resulta em um pagamento menor e encerra a cobertura futura."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B2",
+      "groupName": "Investimento e alienação de ativos",
+      "title": "Cancelamento de apólice de seguro",
+      "irreversibilityNote": "O cancelamento encerra a cobertura imediatamente. Uma nova contratação pode exigir nova análise de risco com prêmios mais altos."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B3",
+      "groupName": "Compromisso financeiro de longo prazo",
+      "title": "Compromisso de assinatura de longo prazo",
+      "irreversibilityNote": "Assinaturas plurianuais fixam obrigações de pagamento. O cancelamento pode não reembolsar o período restante."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B3",
+      "groupName": "Compromisso financeiro de longo prazo",
+      "title": "Contratação de serviço",
+      "irreversibilityNote": "Contratos de serviço criam obrigações financeiras contínuas; sair antes do prazo normalmente gera multas."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B3",
+      "groupName": "Compromisso financeiro de longo prazo",
+      "title": "Autorização de cartão de crédito",
+      "irreversibilityNote": "As cobranças ocorrem imediatamente na autorização. A resolução de uma contestação leva tempo e não é garantida."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Compromisso de capital",
+      "group": "B3",
+      "groupName": "Compromisso financeiro de longo prazo",
+      "title": "Configuração de débito automático",
+      "irreversibilityNote": "Débitos automáticos entram em vigor imediatamente. Você precisa acompanhá-los e cancelá-los por conta própria quando necessário."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Entrar em contato com um ex",
+      "irreversibilityNote": "Reabrir um canal de comunicação fechado muda o estado da relação. A resposta da outra pessoa — ou o silêncio dela — se torna irreversível assim que a mensagem é vista."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Mensagem de término",
+      "irreversibilityNote": "Uma mensagem enviada não pode ser desfeita. O destinatário vai vê-la."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Mensagem de desculpas",
+      "irreversibilityNote": "Um pedido de desculpas enviado redefine a relação. O destinatário vai interpretá-lo do seu próprio jeito."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Mensagem de acusação",
+      "irreversibilityNote": "Uma acusação enviada não pode ser retirada. O impacto na relação é imediato."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Mensagem de ameaça",
+      "irreversibilityNote": "Uma ameaça enviada não pode ser retirada e pode ter consequências jurídicas que vão além da relação."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C1",
+      "groupName": "Mensagem emocional",
+      "title": "Revelação de um segredo",
+      "irreversibilityNote": "Uma mensagem compartilhada não pode ser recuperada. O fato de o destinatário saber disso é permanente."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C2",
+      "groupName": "Mudança nas relações sociais",
+      "title": "Bloquear alguém",
+      "irreversibilityNote": "Bloquear encerra a possibilidade de a outra pessoa entrar em contato com você e pode mudar a relação de forma permanente."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C2",
+      "groupName": "Mudança nas relações sociais",
+      "title": "Sair de um grupo",
+      "irreversibilityNote": "Sair de um grupo remove seu acesso ao histórico e pode ser visto pelos outros membros como um rompimento social."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C2",
+      "groupName": "Mudança nas relações sociais",
+      "title": "Deixar de seguir ou desfazer amizade",
+      "irreversibilityNote": "A outra pessoa pode perceber, e a relação social entre vocês pode mudar."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C2",
+      "groupName": "Mudança nas relações sociais",
+      "title": "Mudança de status de relacionamento",
+      "irreversibilityNote": "Mudar publicamente o status de relacionamento avisa sua rede e muda a forma como os outros veem você."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C2",
+      "groupName": "Mudança nas relações sociais",
+      "title": "Confissão ou declaração pública",
+      "irreversibilityNote": "Uma declaração pública fica visível imediatamente e não pode ser totalmente retirada depois de vista."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C3",
+      "groupName": "Mudança de identidade digital",
+      "title": "Mudança de nome de usuário ou nome de exibição",
+      "irreversibilityNote": "Mudar o nome de uma conta rompe a ligação com registros anteriores e pode confundir quem conhece você."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C3",
+      "groupName": "Mudança de identidade digital",
+      "title": "Exclusão de conta de rede social",
+      "irreversibilityNote": "Excluir uma conta remove sua presença e seus seguidores. O prazo de recuperação é curto ou inexistente."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C3",
+      "groupName": "Mudança de identidade digital",
+      "title": "Remoção do perfil do LinkedIn",
+      "irreversibilityNote": "Remover um perfil profissional apaga seu histórico profissional público e suas conexões de rede."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C3",
+      "groupName": "Mudança de identidade digital",
+      "title": "Exclusão de perfil em app de namoro",
+      "irreversibilityNote": "Excluir um perfil normalmente remove também o histórico de matches e as conversas, que não podem ser restaurados."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Transferência de identidade",
+      "group": "C3",
+      "groupName": "Mudança de identidade digital",
+      "title": "Mudança de conta pública para privada",
+      "irreversibilityNote": "Tornar a conta privada a remove imediatamente da busca pública e pode reduzir um alcance que não será possível recuperar."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D1",
+      "groupName": "Assinatura eletrônica",
+      "title": "Assinatura de NDA",
+      "irreversibilityNote": "Assinar um NDA cria, no momento da assinatura, obrigações de confidencialidade juridicamente exigíveis."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D1",
+      "groupName": "Assinatura eletrônica",
+      "title": "Assinatura de contrato",
+      "irreversibilityNote": "Depois de assinado, você fica vinculado às cláusulas do contrato. Encerrá-lo exige o acordo da outra parte ou um procedimento judicial."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D1",
+      "groupName": "Assinatura eletrônica",
+      "title": "Assinatura de acordo de confidencialidade",
+      "irreversibilityNote": "A assinatura cria obrigações de confidencialidade imediatas e irrevogáveis."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D1",
+      "groupName": "Assinatura eletrônica",
+      "title": "Assinatura de cláusula de não concorrência",
+      "irreversibilityNote": "Assinar uma cláusula de não concorrência restringe suas oportunidades futuras de emprego pelo período estabelecido."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D2",
+      "groupName": "Protocolo de documentos jurídicos",
+      "title": "Declaração de imposto de renda",
+      "irreversibilityNote": "Uma declaração enviada cria um registro oficial. Correções exigem um procedimento formal de retificação."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D2",
+      "groupName": "Protocolo de documentos jurídicos",
+      "title": "Abertura de empresa",
+      "irreversibilityNote": "Abrir uma empresa cria uma pessoa jurídica com obrigações. O encerramento é um procedimento formal separado."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D2",
+      "groupName": "Protocolo de documentos jurídicos",
+      "title": "Pedido de registro de marca",
+      "irreversibilityNote": "Um pedido entra no registro público e gera taxas independentemente do resultado."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D2",
+      "groupName": "Protocolo de documentos jurídicos",
+      "title": "Pedido de patente",
+      "irreversibilityNote": "Um pedido de patente torna sua invenção pública após 18 meses e não pode ser retirado."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D3",
+      "groupName": "Litígio e denúncias",
+      "title": "Ajuizamento de ação",
+      "irreversibilityNote": "Ajuizar uma ação abre um procedimento formal; desistir no meio do caminho é difícil e caro."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D3",
+      "groupName": "Litígio e denúncias",
+      "title": "Denúncia de conta ou conteúdo",
+      "irreversibilityNote": "Uma denúncia enviada dá início a um processo de análise da plataforma que segue de forma independente de você."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D3",
+      "groupName": "Litígio e denúncias",
+      "title": "Reclamação formal contra uma empresa",
+      "irreversibilityNote": "Uma reclamação formal cria um registro e dá início a procedimentos que afetam a outra parte."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Vínculo jurídico",
+      "group": "D3",
+      "groupName": "Litígio e denúncias",
+      "title": "Apresentação de depoimento ou declaração formal",
+      "irreversibilityNote": "Um depoimento apresentado passa a integrar os autos oficiais; correções exigem um procedimento formal."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E1",
+      "groupName": "Consentimento médico",
+      "title": "Assinatura de consentimento cirúrgico",
+      "irreversibilityNote": "Assinar um termo de consentimento cirúrgico autoriza um procedimento com efeitos físicos que não podem ser totalmente revertidos."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E1",
+      "groupName": "Consentimento médico",
+      "title": "Autorização de compartilhamento de dados médicos",
+      "irreversibilityNote": "Dados médicos compartilhados com um destinatário não podem ser retirados desse destinatário."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E1",
+      "groupName": "Consentimento médico",
+      "title": "Envio de laudo diagnóstico",
+      "irreversibilityNote": "Registros de saúde enviados entram em sistemas dos quais talvez você não consiga removê-los completamente."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E2",
+      "groupName": "Compromisso de saúde de longo prazo",
+      "title": "Início de tratamento",
+      "irreversibilityNote": "Iniciar um tratamento cria um registro médico e pode ter efeitos fisiológicos que se acumulam com o tempo."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E2",
+      "groupName": "Compromisso de saúde de longo prazo",
+      "title": "Interrupção de tratamento",
+      "irreversibilityNote": "Interromper um tratamento pode ter consequências médicas. O registro da interrupção passa a fazer parte do seu histórico de saúde."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Compromisso médico",
+      "group": "E2",
+      "groupName": "Compromisso de saúde de longo prazo",
+      "title": "Cadastro como doador de órgãos",
+      "irreversibilityNote": "O cadastro como doador é um registro formal. Cancelá-lo exige um procedimento explícito de retirada."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F1",
+      "groupName": "Autorização de agentes de IA",
+      "title": "Dar a uma IA poder de compra",
+      "irreversibilityNote": "Depois que um agente de IA é autorizado a comprar em seu nome, transações podem ocorrer sem nova confirmação sua."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F1",
+      "groupName": "Autorização de agentes de IA",
+      "title": "Dar a uma IA permissão para publicar em redes sociais",
+      "irreversibilityNote": "Conteúdos publicados por um agente de IA em seu nome ficam públicos sob seu nome e não podem ser revisados antes."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F1",
+      "groupName": "Autorização de agentes de IA",
+      "title": "Ativação de negociação automatizada",
+      "irreversibilityNote": "A negociação automatizada opera continuamente sem exigir sua confirmação para cada transação."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F2",
+      "groupName": "Patrimônio digital",
+      "title": "Designação de contato herdeiro",
+      "irreversibilityNote": "O contato herdeiro designado poderá acessar sua presença digital após a sua morte."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F2",
+      "groupName": "Patrimônio digital",
+      "title": "Criação de testamento digital",
+      "irreversibilityNote": "Um testamento digital define como suas contas serão tratadas após a sua morte. Alterá-lo exige criar um novo documento."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F2",
+      "groupName": "Patrimônio digital",
+      "title": "Designação de herdeiro de conta",
+      "irreversibilityNote": "Designar um herdeiro de conta transfere o controle dos seus ativos a outra pessoa quando as condições previstas forem atendidas."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F3",
+      "groupName": "Vinculação biométrica",
+      "title": "Vinculação de reconhecimento facial",
+      "irreversibilityNote": "Dados biométricos vinculados a uma conta, depois de registrados, não podem ser totalmente excluídos de todos os sistemas."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F3",
+      "groupName": "Vinculação biométrica",
+      "title": "Cadastro em verificação de identidade permanente",
+      "irreversibilityNote": "Uma vinculação de identidade permanente liga sua identidade física a um sistema digital e é difícil de revogar."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F4",
+      "groupName": "Companheiro de IA e relacionamento",
+      "title": "Exclusão de companheiro de IA",
+      "irreversibilityNote": "Excluir um companheiro de IA remove todo o histórico de conversas e a compreensão sobre você que ele acumulou."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F4",
+      "groupName": "Companheiro de IA e relacionamento",
+      "title": "Compartilhamento de dados pessoais sensíveis com um sistema de IA",
+      "irreversibilityNote": "Dados compartilhados com um sistema de IA podem ser usados para treinamento e não podem ser totalmente retirados."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F4",
+      "groupName": "Companheiro de IA e relacionamento",
+      "title": "Dar a um agente de IA acesso a contas pessoais",
+      "irreversibilityNote": "Depois que um agente de IA tem acesso a uma conta, ele pode agir em seu nome em todos os serviços conectados."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F5",
+      "groupName": "Compromisso com sistemas autônomos",
+      "title": "Implantação de agente autônomo",
+      "irreversibilityNote": "Um agente autônomo implantado começa a agir de forma independente. Suas ações podem ser difíceis de rastrear ou reverter."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Autonomia emergente",
+      "group": "F5",
+      "groupName": "Compromisso com sistemas autônomos",
+      "title": "Transferência irreversível de propriedade de ativo digital",
+      "irreversibilityNote": "A propriedade de um ativo digital transferida em uma blockchain é permanente e exige que o destinatário a devolva por iniciativa própria."
+    }
+  ]
+}

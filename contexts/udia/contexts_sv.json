@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "sv",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Radering av konto",
+      "irreversibilityNote": "När kontot har raderats kan ingen av de tillhörande uppgifterna återställas."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Rensning av molndata",
+      "irreversibilityNote": "Molndata som rensats på det här sättet kan inte återställas utan en separat säkerhetskopia."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Radering av chatthistorik",
+      "irreversibilityNote": "Samtalshistorik som tagits bort från en plattform kan inte återställas."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Radering av foton eller filer",
+      "irreversibilityNote": "Filer som raderats utan säkerhetskopia är förlorade för alltid och kan inte hämtas tillbaka."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Borttagning av säkerhetskopia",
+      "irreversibilityNote": "Att radera en säkerhetskopia tar bort den enda vägen att återställa de data den innehåller."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A1",
+      "groupName": "Permanent radering",
+      "title": "Förstöring av blockkedjenyckel",
+      "irreversibilityNote": "När en privat nyckel har förstörts blir alla tillgångar eller poster som den kontrollerar permanent oåtkomliga."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A2",
+      "groupName": "Oåterkallelig publicering",
+      "title": "Offentligt inlägg",
+      "irreversibilityNote": "Även om det raderas senare kan offentligt innehåll redan ha setts, delats eller arkiverats."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A2",
+      "groupName": "Oåterkallelig publicering",
+      "title": "Offentlig kommentar",
+      "irreversibilityNote": "Kommentarer på offentliga plattformar kan ha fångats i skärmbilder innan de raderades."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A2",
+      "groupName": "Oåterkallelig publicering",
+      "title": "Uppladdning av video",
+      "irreversibilityNote": "En uppladdad video kan ses och laddas ned; hur den sprids innan den raderas ligger utanför din kontroll."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A2",
+      "groupName": "Oåterkallelig publicering",
+      "title": "Publicering av stories eller reels",
+      "irreversibilityNote": "Kort innehåll sprids direkt och kan sparas av andra innan det upphör."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A2",
+      "groupName": "Oåterkallelig publicering",
+      "title": "Inskick av anonym anmälan",
+      "irreversibilityNote": "En inskickad anonym anmälan startar förfaranden som du varken kan dra tillbaka eller påverka."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A3",
+      "groupName": "Oföränderlighet efter inskick",
+      "title": "Inlämning av myndighetsblankett",
+      "irreversibilityNote": "Officiella inlämningar skapar formella handlingar; rättelser kräver ett separat förfarande."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A3",
+      "groupName": "Oföränderlighet efter inskick",
+      "title": "Inskick av jobbansökan",
+      "irreversibilityNote": "En inskickad ansökan tas emot direkt; för att dra tillbaka den måste du själv kontakta mottagaren."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A3",
+      "groupName": "Oföränderlighet efter inskick",
+      "title": "Inlämning av ansökningshandlingar",
+      "irreversibilityNote": "Inlämnade handlingar går in i en granskningsprocess som fortsätter utan ytterligare bekräftelse från dig."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A3",
+      "groupName": "Oföränderlighet efter inskick",
+      "title": "Slutförande av registrering",
+      "irreversibilityNote": "Att slutföra en registrering skapar en post och kan medföra senare skyldigheter eller åtaganden."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A3",
+      "groupName": "Oföränderlighet efter inskick",
+      "title": "Publicering av betyg eller recension",
+      "irreversibilityNote": "Offentliga recensioner syns direkt och kan påverka andra innan du hinner redigera dem."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A4",
+      "groupName": "Kryptografiskt åtagande och blockkedjeåtagande",
+      "title": "Överföring av kryptovaluta",
+      "irreversibilityNote": "Blockkedjetransaktioner kan inte backas. Pengar som skickats till fel adress kan inte återfås."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A4",
+      "groupName": "Kryptografiskt åtagande och blockkedjeåtagande",
+      "title": "NFT-transaktion",
+      "irreversibilityNote": "NFT-överföringar registreras permanent i blockkedjan och kan inte backas."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A4",
+      "groupName": "Kryptografiskt åtagande och blockkedjeåtagande",
+      "title": "Plånboksauktorisering",
+      "irreversibilityNote": "En plånboksauktorisering fortsätter att ge tredje part åtkomst till dina tillgångar tills den uttryckligen återkallas."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A4",
+      "groupName": "Kryptografiskt åtagande och blockkedjeåtagande",
+      "title": "Röstning i en DAO",
+      "irreversibilityNote": "En röst i kedjan är slutgiltig när den har skickats och kan varken ändras eller dras tillbaka."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Datas slutgiltighet",
+      "group": "A4",
+      "groupName": "Kryptografiskt åtagande och blockkedjeåtagande",
+      "title": "Driftsättning av smart kontrakt",
+      "irreversibilityNote": "Driftsatta kontrakt körs automatiskt. Fel i koden kan inte rättas efter driftsättningen."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B1",
+      "groupName": "Betalningar och överföringar",
+      "title": "Banköverföring",
+      "irreversibilityNote": "Banköverföringar behandlas omedelbart. Att återkalla dem kräver mottagarens medverkan."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B1",
+      "groupName": "Betalningar och överföringar",
+      "title": "Internationell överföring",
+      "irreversibilityNote": "När de väl har behandlats är internationella överföringar svåra att återkalla och kan medföra extra avgifter."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B1",
+      "groupName": "Betalningar och överföringar",
+      "title": "Betalning med kryptovaluta",
+      "irreversibilityNote": "Betalningar med kryptovaluta är slutgiltiga när de bekräftats i kedjan. Det finns ingen mekanism för återbetalning."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B1",
+      "groupName": "Betalningar och överföringar",
+      "title": "Impulsköp",
+      "irreversibilityNote": "Många köp, särskilt av digitala varor, går inte att få återbetalda när de väl har genomförts."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B1",
+      "groupName": "Betalningar och överföringar",
+      "title": "Aktivering av prenumeration",
+      "irreversibilityNote": "Debiteringen börjar direkt vid aktiveringen. En uppsägning stoppar framtida debiteringar, men den pågående perioden återbetalas normalt inte."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B2",
+      "groupName": "Investering och avyttring av tillgångar",
+      "title": "Köp av aktier eller fonder",
+      "irreversibilityNote": "Marknadsorder genomförs till aktuellt pris. Det faktiska transaktionspriset kan skilja sig från det du såg."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B2",
+      "groupName": "Investering och avyttring av tillgångar",
+      "title": "Avyttring av tillgångar",
+      "irreversibilityNote": "Att sälja en tillgång omvandlar den till pengar till aktuellt marknadspris; transaktionen kan inte göras ogjord."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B2",
+      "groupName": "Investering och avyttring av tillgångar",
+      "title": "Förtida uppsägning av avtal",
+      "irreversibilityNote": "En förtida uppsägning medför normalt avgifter och förlust av upparbetade förmåner."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B2",
+      "groupName": "Investering och avyttring av tillgångar",
+      "title": "Återköp av försäkring",
+      "irreversibilityNote": "Ett förtida återköp leder normalt till en lägre utbetalning och avslutar det framtida skyddet."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B2",
+      "groupName": "Investering och avyttring av tillgångar",
+      "title": "Uppsägning av försäkring",
+      "irreversibilityNote": "Uppsägningen avslutar skyddet omedelbart. En ny försäkring kan kräva ny riskbedömning med högre premier."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B3",
+      "groupName": "Långsiktigt ekonomiskt åtagande",
+      "title": "Långsiktigt prenumerationsåtagande",
+      "irreversibilityNote": "Fleråriga prenumerationer låser fast betalningsskyldigheter. Vid uppsägning kanske den återstående perioden inte återbetalas."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B3",
+      "groupName": "Långsiktigt ekonomiskt åtagande",
+      "title": "Köp av serviceavtal",
+      "irreversibilityNote": "Serviceavtal skapar löpande ekonomiska skyldigheter; att avsluta i förtid medför normalt avgifter."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B3",
+      "groupName": "Långsiktigt ekonomiskt åtagande",
+      "title": "Kreditkortsauktorisering",
+      "irreversibilityNote": "Debiteringar sker direkt vid auktoriseringen. Att lösa en tvist tar tid och är inte garanterat."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Kapitalåtagande",
+      "group": "B3",
+      "groupName": "Långsiktigt ekonomiskt åtagande",
+      "title": "Upplägg av autogiro",
+      "irreversibilityNote": "Autogirobetalningar träder i kraft omedelbart. Du måste själv bevaka och vid behov avsluta dem."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Kontakta ett ex",
+      "irreversibilityNote": "Att öppna en stängd kommunikationskanal igen förändrar relationens läge. Den andras svar — eller tystnad — blir oåterkalleligt så fort meddelandet har setts."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Meddelande om uppbrott",
+      "irreversibilityNote": "Ett skickat meddelande kan inte göras ogjort. Mottagaren kommer att se det."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Ursäktande meddelande",
+      "irreversibilityNote": "En skickad ursäkt definierar relationen på nytt. Mottagaren kommer att tolka den på sitt eget sätt."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Anklagande meddelande",
+      "irreversibilityNote": "En skickad anklagelse kan inte tas tillbaka. Påverkan på relationen är omedelbar."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Hotfullt meddelande",
+      "irreversibilityNote": "Ett skickat hot kan inte dras tillbaka och kan få rättsliga följder som sträcker sig bortom relationen."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C1",
+      "groupName": "Känslomässigt meddelande",
+      "title": "Avslöjande av en hemlighet",
+      "irreversibilityNote": "Ett delat meddelande kan inte hämtas tillbaka. Att mottagaren vet om det är bestående."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C2",
+      "groupName": "Förändring i sociala relationer",
+      "title": "Blockera någon",
+      "irreversibilityNote": "Att blockera tar bort den andras möjlighet att kontakta dig och kan förändra relationen permanent."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C2",
+      "groupName": "Förändring i sociala relationer",
+      "title": "Lämna en grupp",
+      "irreversibilityNote": "Att lämna en grupp tar bort din åtkomst till gruppens historik och kan uppfattas som ett socialt brott av andra medlemmar."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C2",
+      "groupName": "Förändring i sociala relationer",
+      "title": "Sluta följa eller ta bort vän",
+      "irreversibilityNote": "Den andra personen kan märka det, och den sociala relationen mellan er kan förändras."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C2",
+      "groupName": "Förändring i sociala relationer",
+      "title": "Ändring av relationsstatus",
+      "irreversibilityNote": "Att offentligt ändra relationsstatus meddelar ditt nätverk och ändrar hur andra uppfattar dig."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C2",
+      "groupName": "Förändring i sociala relationer",
+      "title": "Offentlig bekännelse eller deklaration",
+      "irreversibilityNote": "En offentlig deklaration syns direkt och kan inte dras tillbaka helt när den väl har setts."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C3",
+      "groupName": "Ändring av digital identitet",
+      "title": "Ändring av användarnamn eller visningsnamn",
+      "irreversibilityNote": "Att ändra ett kontonamn bryter kopplingen till tidigare spår och kan förvirra personer som känner dig."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C3",
+      "groupName": "Ändring av digital identitet",
+      "title": "Radering av konto i sociala medier",
+      "irreversibilityNote": "Att radera ett konto tar bort din närvaro och dina följare. Tiden för återställning är kort eller saknas."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C3",
+      "groupName": "Ändring av digital identitet",
+      "title": "Borttagning av LinkedIn-profil",
+      "irreversibilityNote": "Att ta bort en yrkesprofil raderar din offentliga yrkeshistorik och dina nätverkskontakter."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C3",
+      "groupName": "Ändring av digital identitet",
+      "title": "Radering av profil i dejtingapp",
+      "irreversibilityNote": "Att radera en profil tar normalt också bort matchningshistorik och konversationer, som inte kan återställas."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Identitetsöverföring",
+      "group": "C3",
+      "groupName": "Ändring av digital identitet",
+      "title": "Byte av konto från offentligt till privat",
+      "irreversibilityNote": "Att göra kontot privat tar omedelbart bort det från offentlig sökning och kan minska en räckvidd som inte går att få tillbaka."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D1",
+      "groupName": "Elektronisk underskrift",
+      "title": "Underteckna ett NDA",
+      "irreversibilityNote": "Att underteckna ett NDA skapar, i och med underskriften, rättsligt bindande sekretesskyldigheter."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D1",
+      "groupName": "Elektronisk underskrift",
+      "title": "Underteckna ett avtal",
+      "irreversibilityNote": "När avtalet är undertecknat är du bunden av dess villkor. För att avsluta det krävs motpartens samtycke eller ett rättsligt förfarande."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D1",
+      "groupName": "Elektronisk underskrift",
+      "title": "Underteckna ett sekretessavtal",
+      "irreversibilityNote": "Underskriften skapar omedelbara och oåterkalleliga sekretesskyldigheter."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D1",
+      "groupName": "Elektronisk underskrift",
+      "title": "Underteckna en konkurrensklausul",
+      "irreversibilityNote": "Att underteckna en konkurrensklausul begränsar dina framtida anställningsmöjligheter under den fastställda perioden."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D2",
+      "groupName": "Inlämning av juridiska dokument",
+      "title": "Inlämning av deklaration",
+      "irreversibilityNote": "En inlämnad deklaration skapar en officiell handling. Rättelser kräver ett formellt förfarande."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D2",
+      "groupName": "Inlämning av juridiska dokument",
+      "title": "Bolagsbildning",
+      "irreversibilityNote": "Att bilda ett bolag skapar en juridisk person med skyldigheter. Avveckling är ett separat formellt förfarande."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D2",
+      "groupName": "Inlämning av juridiska dokument",
+      "title": "Varumärkesansökan",
+      "irreversibilityNote": "En ansökan förs in i det offentliga registret och medför avgifter oavsett utfall."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D2",
+      "groupName": "Inlämning av juridiska dokument",
+      "title": "Patentansökan",
+      "irreversibilityNote": "En patentansökan offentliggör din uppfinning efter 18 månader och kan inte dras tillbaka."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D3",
+      "groupName": "Rättstvister och anmälningar",
+      "title": "Väcka talan",
+      "irreversibilityNote": "Att väcka talan inleder ett formellt förfarande; att dra sig ur halvvägs är svårt och kostsamt."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D3",
+      "groupName": "Rättstvister och anmälningar",
+      "title": "Anmälan av konto eller innehåll",
+      "irreversibilityNote": "En inskickad anmälan startar en granskningsprocess hos plattformen som fortsätter oberoende av dig."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D3",
+      "groupName": "Rättstvister och anmälningar",
+      "title": "Formellt klagomål mot ett företag",
+      "irreversibilityNote": "Ett formellt klagomål skapar en handling och startar förfaranden som påverkar motparten."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Rättslig bindning",
+      "group": "D3",
+      "groupName": "Rättstvister och anmälningar",
+      "title": "Inlämning av vittnesmål eller formell utsaga",
+      "irreversibilityNote": "Ett inlämnat vittnesmål blir en del av den officiella akten; rättelser kräver ett formellt förfarande."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E1",
+      "groupName": "Medicinskt samtycke",
+      "title": "Underteckna samtycke till operation",
+      "irreversibilityNote": "Att underteckna ett samtycke till operation godkänner ett ingrepp med fysiska följder som inte kan göras helt ogjorda."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E1",
+      "groupName": "Medicinskt samtycke",
+      "title": "Tillstånd att dela medicinska uppgifter",
+      "irreversibilityNote": "Medicinska uppgifter som delats med en mottagare kan inte hämtas tillbaka från den mottagaren."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E1",
+      "groupName": "Medicinskt samtycke",
+      "title": "Uppladdning av diagnosrapport",
+      "irreversibilityNote": "Uppladdade hälsouppgifter hamnar i system som du kanske inte kan ta bort dem helt ifrån."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E2",
+      "groupName": "Långsiktigt hälsoåtagande",
+      "title": "Påbörja behandling",
+      "irreversibilityNote": "Att påbörja en behandling skapar en journalanteckning och kan ge fysiologiska effekter som byggs upp över tid."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E2",
+      "groupName": "Långsiktigt hälsoåtagande",
+      "title": "Avbryta behandling",
+      "irreversibilityNote": "Att avbryta en behandling kan få medicinska följder. Anteckningen om avbrottet blir en del av din sjukdomshistoria."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Medicinskt åtagande",
+      "group": "E2",
+      "groupName": "Långsiktigt hälsoåtagande",
+      "title": "Registrering som organdonator",
+      "irreversibilityNote": "Donatorsregistrering är en formell handling. Att avregistrera sig kräver ett uttryckligt återkallelseförfarande."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F1",
+      "groupName": "Auktorisering av AI-agenter",
+      "title": "Ge en AI köpbefogenhet",
+      "irreversibilityNote": "När en AI-agent har fått befogenhet att köpa å dina vägnar kan transaktioner ske utan ytterligare bekräftelse från dig."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F1",
+      "groupName": "Auktorisering av AI-agenter",
+      "title": "Ge en AI tillstånd att publicera i sociala medier",
+      "irreversibilityNote": "Innehåll som en AI-agent publicerar å dina vägnar blir offentligt i ditt namn och kan inte granskas i förväg."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F1",
+      "groupName": "Auktorisering av AI-agenter",
+      "title": "Aktivering av automatiserad handel",
+      "irreversibilityNote": "Automatiserad handel pågår kontinuerligt utan att kräva din bekräftelse för varje transaktion."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F2",
+      "groupName": "Digitalt arv",
+      "title": "Utse en arvskontakt",
+      "irreversibilityNote": "Den utsedda arvskontakten kan få åtkomst till din digitala närvaro efter din död."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F2",
+      "groupName": "Digitalt arv",
+      "title": "Upprätta ett digitalt testamente",
+      "irreversibilityNote": "Ett digitalt testamente anger vad som ska hända med dina konton efter din död. För att ändra det krävs ett nytt dokument."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F2",
+      "groupName": "Digitalt arv",
+      "title": "Utse en kontoarvinge",
+      "irreversibilityNote": "Att utse en kontoarvinge överför kontrollen över dina tillgångar till någon annan när de angivna villkoren är uppfyllda."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F3",
+      "groupName": "Biometrisk koppling",
+      "title": "Koppling av ansiktsigenkänning",
+      "irreversibilityNote": "Biometriska uppgifter som kopplats till ett konto kan efter registreringen inte raderas helt ur alla system."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F3",
+      "groupName": "Biometrisk koppling",
+      "title": "Registrering för permanent identitetsverifiering",
+      "irreversibilityNote": "En permanent identitetskoppling knyter din fysiska identitet till ett digitalt system och är svår att återkalla."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F4",
+      "groupName": "AI-följeslagare och relation",
+      "title": "Radering av AI-följeslagare",
+      "irreversibilityNote": "Att radera en AI-följeslagare tar bort hela samtalshistoriken och den förståelse av dig som den har byggt upp."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F4",
+      "groupName": "AI-följeslagare och relation",
+      "title": "Dela känsliga personuppgifter med ett AI-system",
+      "irreversibilityNote": "Uppgifter som delats med ett AI-system kan användas för träning och kan inte hämtas tillbaka helt."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F4",
+      "groupName": "AI-följeslagare och relation",
+      "title": "Ge en AI-agent åtkomst till personliga konton",
+      "irreversibilityNote": "När en AI-agent har kontoåtkomst kan den agera å dina vägnar i alla anslutna tjänster."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F5",
+      "groupName": "Åtagande gentemot autonoma system",
+      "title": "Driftsättning av autonom agent",
+      "irreversibilityNote": "En driftsatt autonom agent börjar agera självständigt. Dess handlingar kan vara svåra att spåra eller göra ogjorda."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Framväxande autonomi",
+      "group": "F5",
+      "groupName": "Åtagande gentemot autonoma system",
+      "title": "Oåterkallelig överlåtelse av äganderätt till digital tillgång",
+      "irreversibilityNote": "Äganderätt till en digital tillgång som överlåtits i en blockkedja är permanent; bara mottagaren kan på eget initiativ lämna tillbaka den."
+    }
+  ]
+}

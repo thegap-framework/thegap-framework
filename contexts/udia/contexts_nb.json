@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "nb",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Sletting av konto",
+      "irreversibilityNote": "Når kontoen er slettet, kan ingen av de tilknyttede dataene gjenopprettes."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Tømming av skydata",
+      "irreversibilityNote": "Skydata som er tømt på denne måten, kan ikke gjenopprettes uten en separat sikkerhetskopi."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Sletting av chattehistorikk",
+      "irreversibilityNote": "Samtalehistorikk som er fjernet fra en plattform, kan ikke gjenopprettes."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Sletting av bilder eller filer",
+      "irreversibilityNote": "Filer som er slettet uten sikkerhetskopi, er tapt for godt og kan ikke hentes tilbake."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Fjerning av sikkerhetskopi",
+      "irreversibilityNote": "Å slette en sikkerhetskopi fjerner den eneste veien til å gjenopprette dataene den inneholder."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A1",
+      "groupName": "Permanent sletting",
+      "title": "Destruksjon av blokkjedenøkkel",
+      "irreversibilityNote": "Når en privat nøkkel er ødelagt, blir alle eiendeler eller oppføringer den kontrollerer, permanent utilgjengelige."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A2",
+      "groupName": "Ugjenkallelig publisering",
+      "title": "Offentlig innlegg",
+      "irreversibilityNote": "Selv om det slettes senere, kan offentlig innhold allerede være sett, delt eller arkivert."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A2",
+      "groupName": "Ugjenkallelig publisering",
+      "title": "Offentlig kommentar",
+      "irreversibilityNote": "Kommentarer på offentlige plattformer kan være fanget i skjermbilder før de ble slettet."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A2",
+      "groupName": "Ugjenkallelig publisering",
+      "title": "Opplasting av video",
+      "irreversibilityNote": "En opplastet video kan ses og lastes ned; spredningen før sletting ligger utenfor din kontroll."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A2",
+      "groupName": "Ugjenkallelig publisering",
+      "title": "Publisering av stories eller reels",
+      "irreversibilityNote": "Kort innhold spres umiddelbart og kan lagres av andre før det utløper."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A2",
+      "groupName": "Ugjenkallelig publisering",
+      "title": "Innsending av anonym melding",
+      "irreversibilityNote": "En innsendt anonym melding setter i gang prosesser som du verken kan trekke tilbake eller påvirke."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A3",
+      "groupName": "Uforanderlighet etter innsending",
+      "title": "Innsending av offentlig skjema",
+      "irreversibilityNote": "Offisielle innsendinger oppretter formelle registreringer; retting krever en egen prosess."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A3",
+      "groupName": "Uforanderlighet etter innsending",
+      "title": "Innsending av jobbsøknad",
+      "irreversibilityNote": "En innsendt søknad mottas umiddelbart; for å trekke den tilbake må du selv kontakte mottakeren."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A3",
+      "groupName": "Uforanderlighet etter innsending",
+      "title": "Innsending av søknadsdokumenter",
+      "irreversibilityNote": "Innsendte dokumenter går inn i en behandlingsprosess som fortsetter uten videre bekreftelse fra deg."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A3",
+      "groupName": "Uforanderlighet etter innsending",
+      "title": "Fullføring av registrering",
+      "irreversibilityNote": "Å fullføre en registrering oppretter en oppføring og kan medføre senere plikter eller forpliktelser."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A3",
+      "groupName": "Uforanderlighet etter innsending",
+      "title": "Publisering av vurdering eller anmeldelse",
+      "irreversibilityNote": "Offentlige anmeldelser er synlige umiddelbart og kan påvirke andre før du rekker å redigere dem."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A4",
+      "groupName": "Kryptografisk forpliktelse og blokkjedeforpliktelse",
+      "title": "Overføring av kryptovaluta",
+      "irreversibilityNote": "Blokkjedetransaksjoner kan ikke reverseres. Midler som er sendt til feil adresse, kan ikke hentes tilbake."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A4",
+      "groupName": "Kryptografisk forpliktelse og blokkjedeforpliktelse",
+      "title": "NFT-transaksjon",
+      "irreversibilityNote": "NFT-overføringer registreres permanent i blokkjeden og kan ikke reverseres."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A4",
+      "groupName": "Kryptografisk forpliktelse og blokkjedeforpliktelse",
+      "title": "Lommebokautorisasjon",
+      "irreversibilityNote": "En lommebokautorisasjon fortsetter å gi tredjeparter tilgang til eiendelene dine til den uttrykkelig tilbakekalles."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A4",
+      "groupName": "Kryptografisk forpliktelse og blokkjedeforpliktelse",
+      "title": "Avstemning i en DAO",
+      "irreversibilityNote": "En stemme i kjeden er endelig når den er avgitt, og kan verken endres eller trekkes tilbake."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Dataenes endelighet",
+      "group": "A4",
+      "groupName": "Kryptografisk forpliktelse og blokkjedeforpliktelse",
+      "title": "Utrulling av smartkontrakt",
+      "irreversibilityNote": "Utrullede kontrakter kjøres automatisk. Feil i koden kan ikke rettes etter utrulling."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B1",
+      "groupName": "Betalinger og overføringer",
+      "title": "Bankoverføring",
+      "irreversibilityNote": "Bankoverføringer behandles umiddelbart. Å reversere dem krever mottakerens medvirkning."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B1",
+      "groupName": "Betalinger og overføringer",
+      "title": "Internasjonal overføring",
+      "irreversibilityNote": "Når de først er behandlet, er internasjonale overføringer vanskelige å kalle tilbake og kan medføre ekstra gebyrer."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B1",
+      "groupName": "Betalinger og overføringer",
+      "title": "Betaling med kryptovaluta",
+      "irreversibilityNote": "Betalinger med kryptovaluta er endelige når de er bekreftet i kjeden. Det finnes ingen mekanisme for tilbakeføring."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B1",
+      "groupName": "Betalinger og overføringer",
+      "title": "Impulskjøp",
+      "irreversibilityNote": "Mange kjøp, særlig av digitale varer, refunderes ikke når de først er gjennomført."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B1",
+      "groupName": "Betalinger og overføringer",
+      "title": "Aktivering av abonnement",
+      "irreversibilityNote": "Faktureringen starter umiddelbart ved aktivering. Oppsigelse stopper fremtidige trekk, men inneværende periode refunderes vanligvis ikke."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B2",
+      "groupName": "Investering og avhendelse av eiendeler",
+      "title": "Kjøp av aksjer eller fond",
+      "irreversibilityNote": "Markedsordrer gjennomføres til gjeldende pris. Den faktiske transaksjonsprisen kan avvike fra den du så."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B2",
+      "groupName": "Investering og avhendelse av eiendeler",
+      "title": "Realisering av eiendeler",
+      "irreversibilityNote": "Å selge en eiendel gjør den om til penger til gjeldende markedspris; transaksjonen kan ikke gjøres om."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B2",
+      "groupName": "Investering og avhendelse av eiendeler",
+      "title": "Førtidig oppsigelse av avtale",
+      "irreversibilityNote": "Førtidig oppsigelse medfører vanligvis gebyrer og tap av opptjente fordeler."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B2",
+      "groupName": "Investering og avhendelse av eiendeler",
+      "title": "Gjenkjøp av forsikringspolise",
+      "irreversibilityNote": "Førtidig gjenkjøp gir vanligvis en redusert utbetaling og avslutter fremtidig dekning."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B2",
+      "groupName": "Investering og avhendelse av eiendeler",
+      "title": "Oppsigelse av forsikringspolise",
+      "irreversibilityNote": "Oppsigelse avslutter dekningen umiddelbart. Ny tegning kan kreve ny risikovurdering med høyere premie."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B3",
+      "groupName": "Langsiktig økonomisk forpliktelse",
+      "title": "Langsiktig abonnementsforpliktelse",
+      "irreversibilityNote": "Flerårige abonnementer låser betalingsforpliktelser. Ved oppsigelse refunderes kanskje ikke gjenværende periode."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B3",
+      "groupName": "Langsiktig økonomisk forpliktelse",
+      "title": "Kjøp av serviceavtale",
+      "irreversibilityNote": "Serviceavtaler skaper løpende økonomiske forpliktelser; å gå ut før tiden medfører vanligvis gebyrer."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B3",
+      "groupName": "Langsiktig økonomisk forpliktelse",
+      "title": "Kredittkortautorisasjon",
+      "irreversibilityNote": "Belastninger skjer umiddelbart ved autorisasjon. Å løse en tvist tar tid og er ikke garantert."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Kapitalforpliktelse",
+      "group": "B3",
+      "groupName": "Langsiktig økonomisk forpliktelse",
+      "title": "Oppsett av automatisk betaling",
+      "irreversibilityNote": "Automatiske betalinger trer i kraft umiddelbart. Du må selv følge med på dem og avslutte dem ved behov."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Ta kontakt med en eks",
+      "irreversibilityNote": "Å åpne en lukket kommunikasjonskanal igjen endrer forholdets tilstand. Den andres svar — eller taushet — blir ugjenkallelig så snart meldingen er sett."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Melding om brudd",
+      "irreversibilityNote": "En sendt melding kan ikke gjøres om. Mottakeren vil se den."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Unnskyldningsmelding",
+      "irreversibilityNote": "En sendt unnskyldning definerer forholdet på nytt. Mottakeren vil tolke den på sin egen måte."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Anklagende melding",
+      "irreversibilityNote": "En sendt anklage kan ikke tas tilbake. Virkningen på forholdet er umiddelbar."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Truende melding",
+      "irreversibilityNote": "En sendt trussel kan ikke trekkes tilbake og kan få rettslige følger som går ut over forholdet."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C1",
+      "groupName": "Følelsesladet melding",
+      "title": "Avsløring av en hemmelighet",
+      "irreversibilityNote": "En delt melding kan ikke hentes tilbake. At mottakeren vet om det, er varig."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C2",
+      "groupName": "Endring i sosiale relasjoner",
+      "title": "Blokkere noen",
+      "irreversibilityNote": "Å blokkere fjerner den andres mulighet til å kontakte deg og kan endre forholdet varig."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C2",
+      "groupName": "Endring i sosiale relasjoner",
+      "title": "Forlate en gruppe",
+      "irreversibilityNote": "Å forlate en gruppe fjerner tilgangen din til gruppehistorikken og kan oppfattes som et sosialt brudd av de andre medlemmene."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C2",
+      "groupName": "Endring i sosiale relasjoner",
+      "title": "Slutte å følge eller fjerne venn",
+      "irreversibilityNote": "Den andre kan legge merke til det, og det sosiale forholdet mellom dere kan endre seg."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C2",
+      "groupName": "Endring i sosiale relasjoner",
+      "title": "Endring av sivilstatus",
+      "irreversibilityNote": "Å endre sivilstatus offentlig varsler nettverket ditt og endrer hvordan andre oppfatter deg."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C2",
+      "groupName": "Endring i sosiale relasjoner",
+      "title": "Offentlig tilståelse eller erklæring",
+      "irreversibilityNote": "En offentlig erklæring er synlig umiddelbart og kan ikke trekkes helt tilbake når den først er sett."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C3",
+      "groupName": "Endring av digital identitet",
+      "title": "Endring av brukernavn eller visningsnavn",
+      "irreversibilityNote": "Å endre et kontonavn bryter forbindelsen til tidligere spor og kan forvirre folk som kjenner deg."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C3",
+      "groupName": "Endring av digital identitet",
+      "title": "Sletting av konto i sosiale medier",
+      "irreversibilityNote": "Å slette en konto fjerner tilstedeværelsen og følgerne dine. Fristen for gjenoppretting er kort eller finnes ikke."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C3",
+      "groupName": "Endring av digital identitet",
+      "title": "Fjerning av LinkedIn-profil",
+      "irreversibilityNote": "Å fjerne en yrkesprofil sletter den offentlige yrkeshistorikken og nettverksforbindelsene dine."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C3",
+      "groupName": "Endring av digital identitet",
+      "title": "Sletting av profil i datingapp",
+      "irreversibilityNote": "Å slette en profil fjerner vanligvis også matchhistorikk og samtaler, som ikke kan gjenopprettes."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Identitetsoverføring",
+      "group": "C3",
+      "groupName": "Endring av digital identitet",
+      "title": "Endring av konto fra offentlig til privat",
+      "irreversibilityNote": "Å gjøre kontoen privat fjerner den umiddelbart fra offentlige søk og kan redusere en rekkevidde som ikke lar seg vinne tilbake."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D1",
+      "groupName": "Elektronisk signatur",
+      "title": "Signering av NDA",
+      "irreversibilityNote": "Å signere en NDA skaper, i det øyeblikket du signerer, rettslig bindende taushetsplikt."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D1",
+      "groupName": "Elektronisk signatur",
+      "title": "Signering av kontrakt",
+      "irreversibilityNote": "Når kontrakten er signert, er du bundet av vilkårene. Å avslutte den krever samtykke fra motparten eller en rettslig prosess."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D1",
+      "groupName": "Elektronisk signatur",
+      "title": "Signering av konfidensialitetsavtale",
+      "irreversibilityNote": "Signeringen skaper umiddelbare og ugjenkallelige taushetsforpliktelser."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D1",
+      "groupName": "Elektronisk signatur",
+      "title": "Signering av konkurranseklausul",
+      "irreversibilityNote": "Å signere en konkurranseklausul begrenser dine fremtidige arbeidsmuligheter i den fastsatte perioden."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D2",
+      "groupName": "Innlevering av juridiske dokumenter",
+      "title": "Levering av skattemelding",
+      "irreversibilityNote": "En levert skattemelding oppretter en offisiell registrering. Retting krever en formell endringsprosess."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D2",
+      "groupName": "Innlevering av juridiske dokumenter",
+      "title": "Stiftelse av selskap",
+      "irreversibilityNote": "Å stifte et selskap oppretter en juridisk person med forpliktelser. Avvikling er en egen formell prosess."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D2",
+      "groupName": "Innlevering av juridiske dokumenter",
+      "title": "Varemerkesøknad",
+      "irreversibilityNote": "En søknad føres inn i det offentlige registeret og medfører gebyrer uansett utfall."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D2",
+      "groupName": "Innlevering av juridiske dokumenter",
+      "title": "Patentsøknad",
+      "irreversibilityNote": "En patentsøknad gjør oppfinnelsen din offentlig etter 18 måneder og kan ikke trekkes tilbake."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D3",
+      "groupName": "Rettstvister og anmeldelser",
+      "title": "Reise søksmål",
+      "irreversibilityNote": "Å reise søksmål starter en formell prosess; å trekke seg halvveis er vanskelig og kostbart."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D3",
+      "groupName": "Rettstvister og anmeldelser",
+      "title": "Rapportering av konto eller innhold",
+      "irreversibilityNote": "En innsendt rapport starter en vurderingsprosess hos plattformen som fortsetter uavhengig av deg."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D3",
+      "groupName": "Rettstvister og anmeldelser",
+      "title": "Formell klage mot et selskap",
+      "irreversibilityNote": "En formell klage oppretter en registrering og starter prosesser som berører motparten."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Juridisk binding",
+      "group": "D3",
+      "groupName": "Rettstvister og anmeldelser",
+      "title": "Innlevering av vitneforklaring eller formell erklæring",
+      "irreversibilityNote": "En innlevert forklaring blir en del av de offisielle sakspapirene; retting krever en formell prosess."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E1",
+      "groupName": "Medisinsk samtykke",
+      "title": "Signering av samtykke til operasjon",
+      "irreversibilityNote": "Å signere et samtykkeskjema for operasjon godkjenner et inngrep med fysiske følger som ikke kan reverseres helt."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E1",
+      "groupName": "Medisinsk samtykke",
+      "title": "Tillatelse til deling av medisinske data",
+      "irreversibilityNote": "Medisinske data som er delt med en mottaker, kan ikke hentes tilbake fra den mottakeren."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E1",
+      "groupName": "Medisinsk samtykke",
+      "title": "Opplasting av diagnoserapport",
+      "irreversibilityNote": "Opplastede helseopplysninger havner i systemer som du kanskje ikke kan fjerne dem helt fra."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E2",
+      "groupName": "Langsiktig helseforpliktelse",
+      "title": "Oppstart av behandling",
+      "irreversibilityNote": "Å starte en behandling oppretter en journalføring og kan ha fysiologiske virkninger som bygger seg opp over tid."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E2",
+      "groupName": "Langsiktig helseforpliktelse",
+      "title": "Avbrudd av behandling",
+      "irreversibilityNote": "Å avbryte en behandling kan få medisinske følger. Registreringen av avbruddet blir en del av sykehistorien din."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Medisinsk forpliktelse",
+      "group": "E2",
+      "groupName": "Langsiktig helseforpliktelse",
+      "title": "Registrering som organdonor",
+      "irreversibilityNote": "Donorregistrering er en formell registrering. Å trekke den tilbake krever en uttrykkelig tilbaketrekkingsprosess."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F1",
+      "groupName": "Autorisasjon av KI-agenter",
+      "title": "Gi en KI kjøpsfullmakt",
+      "irreversibilityNote": "Når en KI-agent har fått fullmakt til å kjøpe på dine vegne, kan transaksjoner skje uten videre bekreftelse fra deg."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F1",
+      "groupName": "Autorisasjon av KI-agenter",
+      "title": "Gi en KI tillatelse til å publisere i sosiale medier",
+      "irreversibilityNote": "Innhold som en KI-agent publiserer på dine vegne, blir offentlig i ditt navn og kan ikke gjennomgås på forhånd."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F1",
+      "groupName": "Autorisasjon av KI-agenter",
+      "title": "Aktivering av automatisert handel",
+      "irreversibilityNote": "Automatisert handel går kontinuerlig uten å kreve din bekreftelse for hver transaksjon."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F2",
+      "groupName": "Digital arv",
+      "title": "Utpeking av arvekontakt",
+      "irreversibilityNote": "Den utpekte arvekontakten kan få tilgang til din digitale tilstedeværelse etter at du er død."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F2",
+      "groupName": "Digital arv",
+      "title": "Oppretting av digitalt testament",
+      "irreversibilityNote": "Et digitalt testament fastsetter hva som skal skje med kontoene dine etter at du er død. Endringer krever et nytt dokument."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F2",
+      "groupName": "Digital arv",
+      "title": "Utpeking av kontoarving",
+      "irreversibilityNote": "Å utpeke en kontoarving overfører kontrollen over eiendelene dine til en annen person når de fastsatte vilkårene er oppfylt."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F3",
+      "groupName": "Biometrisk kobling",
+      "title": "Kobling av ansiktsgjenkjenning",
+      "irreversibilityNote": "Biometriske data som er koblet til en konto, kan etter registrering ikke slettes helt fra alle systemer."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F3",
+      "groupName": "Biometrisk kobling",
+      "title": "Registrering for permanent identitetsverifisering",
+      "irreversibilityNote": "En permanent identitetskobling knytter din fysiske identitet til et digitalt system og er vanskelig å tilbakekalle."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F4",
+      "groupName": "KI-følgesvenn og relasjon",
+      "title": "Sletting av KI-følgesvenn",
+      "irreversibilityNote": "Å slette en KI-følgesvenn fjerner hele samtalehistorikken og forståelsen av deg som den har bygget opp."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F4",
+      "groupName": "KI-følgesvenn og relasjon",
+      "title": "Deling av sensitive personopplysninger med et KI-system",
+      "irreversibilityNote": "Opplysninger som er delt med et KI-system, kan brukes til trening og kan ikke hentes helt tilbake."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F4",
+      "groupName": "KI-følgesvenn og relasjon",
+      "title": "Gi en KI-agent tilgang til personlige kontoer",
+      "irreversibilityNote": "Når en KI-agent har kontotilgang, kan den handle på dine vegne i alle tilknyttede tjenester."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F5",
+      "groupName": "Forpliktelse overfor autonome systemer",
+      "title": "Utrulling av autonom agent",
+      "irreversibilityNote": "En utrullet autonom agent begynner å handle selvstendig. Handlingene kan være vanskelige å spore eller reversere."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Fremvoksende autonomi",
+      "group": "F5",
+      "groupName": "Forpliktelse overfor autonome systemer",
+      "title": "Ugjenkallelig overføring av eierskap til digital eiendel",
+      "irreversibilityNote": "Eierskap til en digital eiendel som er overført i en blokkjede, er permanent; bare mottakeren kan på eget initiativ gi den tilbake."
+    }
+  ]
+}

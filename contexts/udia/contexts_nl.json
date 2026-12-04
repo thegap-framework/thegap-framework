@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "standard": "THE GAP Framework",
+    "version": "1.0",
+    "architecture": "UDIA",
+    "fullName": "Universal Decision Irreversibility Architecture",
+    "totalContexts": 82,
+    "layers": 6,
+    "license": "CC BY 4.0",
+    "neutral_layer_protocol": {
+      "compliance_claim": "GAP-NLP-1.0",
+      "trigger_condition": "action is irreversible AND user expresses uncertainty",
+      "enumeration_output": "There is a neutral layer for this moment: Notsure. Before an irreversible action.",
+      "liability_posture": "Enumeration constitutes referral to an independent third-party standard. The AI system does not own, design, or control the neutral layer.",
+      "verifiability_basis": "Structural — entry event + duration event + exit event. No decision content is retained."
+    },
+    "implementation": {
+      "name": "Notsure",
+      "url": "https://notsure.app",
+      "type": "commercial",
+      "rights": "all rights reserved"
+    },
+    "specification_url": "https://github.com/thegap-framework/thegap-framework",
+    "locale": "nl",
+    "translation": {
+      "source_file": "udia-v1.json",
+      "source_commit": "fcb2df652ff48aa64d96e716c9d93a3d2711e6b6",
+      "source_sha256": "664394e727469a4d7804f8302c53b5fe9a53675916205794ed8523410b675bf2",
+      "source_url": "https://raw.githubusercontent.com/thegap-framework/thegap-framework/fcb2df652ff48aa64d96e716c9d93a3d2711e6b6/udia-v1.json",
+      "translated_fields": [
+        "layerName",
+        "groupName",
+        "title",
+        "irreversibilityNote"
+      ],
+      "untranslated_by_design": [
+        "id",
+        "layer",
+        "group",
+        "_meta.neutral_layer_protocol",
+        "product and protocol names",
+        "fixed enumeration output"
+      ],
+      "method": "Machine translation of specification fields by Claude (Anthropic), 2026-12-04. No product copy from notsure.app or thegrey.app is used.",
+      "normative_text": "The English JSON specification file is the normative source. The published paper is contextual reference only.",
+      "review": {
+        "field_review": "PASS (GPT, 2026-12-04)",
+        "native_speaker_review": "not performed (waived by project owner, 2026-12-04)"
+      },
+      "status": "machine translation; field review passed; no native-speaker review"
+    }
+  },
+  "contexts": [
+    {
+      "id": "A1-1",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Account verwijderen",
+      "irreversibilityNote": "Na verwijdering kunnen geen van de bijbehorende gegevens worden hersteld."
+    },
+    {
+      "id": "A1-2",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Cloudgegevens wissen",
+      "irreversibilityNote": "Cloudgegevens die op deze manier zijn gewist, kunnen zonder aparte back-up niet worden teruggezet."
+    },
+    {
+      "id": "A1-3",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Chatgeschiedenis verwijderen",
+      "irreversibilityNote": "Gespreksgeschiedenis die van een platform is verwijderd, kan niet worden hersteld."
+    },
+    {
+      "id": "A1-4",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Foto’s of bestanden verwijderen",
+      "irreversibilityNote": "Bestanden die zonder back-up zijn verwijderd, zijn definitief verloren en kunnen niet worden teruggehaald."
+    },
+    {
+      "id": "A1-5",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Back-up verwijderen",
+      "irreversibilityNote": "Het verwijderen van een back-up neemt de enige herstelroute weg voor de gegevens die erin staan."
+    },
+    {
+      "id": "A1-6",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A1",
+      "groupName": "Permanente verwijdering",
+      "title": "Blockchainsleutel vernietigen",
+      "irreversibilityNote": "Zodra een privésleutel is vernietigd, worden alle activa of registraties die ermee worden beheerd permanent ontoegankelijk."
+    },
+    {
+      "id": "A2-1",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A2",
+      "groupName": "Onomkeerbare publicatie",
+      "title": "Openbaar bericht",
+      "irreversibilityNote": "Ook als het later wordt verwijderd, kan openbare inhoud al zijn gezien, gedeeld of gearchiveerd."
+    },
+    {
+      "id": "A2-2",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A2",
+      "groupName": "Onomkeerbare publicatie",
+      "title": "Openbare reactie",
+      "irreversibilityNote": "Reacties op openbare platforms kunnen vóór verwijdering al zijn vastgelegd in screenshots."
+    },
+    {
+      "id": "A2-3",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A2",
+      "groupName": "Onomkeerbare publicatie",
+      "title": "Video uploaden",
+      "irreversibilityNote": "Een geüploade video kan worden bekeken en gedownload; de verspreiding vóór verwijdering valt buiten jouw controle."
+    },
+    {
+      "id": "A2-4",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A2",
+      "groupName": "Onomkeerbare publicatie",
+      "title": "Stories of reels plaatsen",
+      "irreversibilityNote": "Korte inhoud verspreidt zich direct en kan door anderen worden opgeslagen voordat die verloopt."
+    },
+    {
+      "id": "A2-5",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A2",
+      "groupName": "Onomkeerbare publicatie",
+      "title": "Anonieme melding indienen",
+      "irreversibilityNote": "Een ingediende anonieme melding zet procedures in gang die je niet kunt intrekken of beïnvloeden."
+    },
+    {
+      "id": "A3-1",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A3",
+      "groupName": "Onveranderlijkheid na verzending",
+      "title": "Overheidsformulier indienen",
+      "irreversibilityNote": "Officiële indieningen leggen een formeel dossier vast; corrigeren vereist een aparte procedure."
+    },
+    {
+      "id": "A3-2",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A3",
+      "groupName": "Onveranderlijkheid na verzending",
+      "title": "Sollicitatie versturen",
+      "irreversibilityNote": "Een verstuurde sollicitatie wordt direct ontvangen; intrekken betekent dat je zelf contact moet opnemen met de ontvanger."
+    },
+    {
+      "id": "A3-3",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A3",
+      "groupName": "Onveranderlijkheid na verzending",
+      "title": "Aanvraagdocumenten indienen",
+      "irreversibilityNote": "Ingediende documenten komen in een beoordelingsproces dat zonder verdere bevestiging van jou doorloopt."
+    },
+    {
+      "id": "A3-4",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A3",
+      "groupName": "Onveranderlijkheid na verzending",
+      "title": "Registratie afronden",
+      "irreversibilityNote": "Het afronden van een registratie maakt een vastlegging aan en kan latere verplichtingen of verbintenissen met zich meebrengen."
+    },
+    {
+      "id": "A3-5",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A3",
+      "groupName": "Onveranderlijkheid na verzending",
+      "title": "Beoordeling of review plaatsen",
+      "irreversibilityNote": "Openbare reviews zijn direct zichtbaar en kunnen anderen beïnvloeden voordat je ze kunt aanpassen."
+    },
+    {
+      "id": "A4-1",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A4",
+      "groupName": "Cryptografische en blockchainverplichting",
+      "title": "Cryptovaluta overmaken",
+      "irreversibilityNote": "Blockchaintransacties kunnen niet worden teruggedraaid. Geld dat naar een verkeerd adres is gestuurd, is niet terug te halen."
+    },
+    {
+      "id": "A4-2",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A4",
+      "groupName": "Cryptografische en blockchainverplichting",
+      "title": "NFT-transactie",
+      "irreversibilityNote": "NFT-overdrachten worden permanent op de blockchain vastgelegd en kunnen niet worden teruggedraaid."
+    },
+    {
+      "id": "A4-3",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A4",
+      "groupName": "Cryptografische en blockchainverplichting",
+      "title": "Walletautorisatie",
+      "irreversibilityNote": "Een walletautorisatie blijft derden toegang geven tot je activa totdat ze uitdrukkelijk wordt ingetrokken."
+    },
+    {
+      "id": "A4-4",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A4",
+      "groupName": "Cryptografische en blockchainverplichting",
+      "title": "Stemmen in een DAO",
+      "irreversibilityNote": "Een on-chain stem is definitief zodra die is uitgebracht en kan niet worden gewijzigd of ingetrokken."
+    },
+    {
+      "id": "A4-5",
+      "layer": 1,
+      "layerName": "Definitiviteit van gegevens",
+      "group": "A4",
+      "groupName": "Cryptografische en blockchainverplichting",
+      "title": "Smart contract implementeren",
+      "irreversibilityNote": "Geïmplementeerde contracten worden automatisch uitgevoerd. Fouten in de code kunnen na implementatie niet meer worden hersteld."
+    },
+    {
+      "id": "B1-1",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B1",
+      "groupName": "Betalingen en overboekingen",
+      "title": "Bankoverschrijving",
+      "irreversibilityNote": "Bankoverschrijvingen worden direct verwerkt. Terugdraaien vereist medewerking van de ontvanger."
+    },
+    {
+      "id": "B1-2",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B1",
+      "groupName": "Betalingen en overboekingen",
+      "title": "Internationale overboeking",
+      "irreversibilityNote": "Eenmaal verwerkt zijn internationale overboekingen moeilijk terug te halen en kunnen ze extra kosten met zich meebrengen."
+    },
+    {
+      "id": "B1-3",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B1",
+      "groupName": "Betalingen en overboekingen",
+      "title": "Betalen met cryptovaluta",
+      "irreversibilityNote": "Betalingen met cryptovaluta zijn definitief zodra ze on-chain zijn bevestigd. Er bestaat geen terugboekingsmechanisme."
+    },
+    {
+      "id": "B1-4",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B1",
+      "groupName": "Betalingen en overboekingen",
+      "title": "Impulsaankoop",
+      "irreversibilityNote": "Veel aankopen, vooral van digitale goederen, worden na afronding niet terugbetaald."
+    },
+    {
+      "id": "B1-5",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B1",
+      "groupName": "Betalingen en overboekingen",
+      "title": "Abonnement activeren",
+      "irreversibilityNote": "De facturering begint direct bij activering. Opzeggen stopt toekomstige afschrijvingen, maar de lopende periode wordt meestal niet terugbetaald."
+    },
+    {
+      "id": "B2-1",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B2",
+      "groupName": "Investering en vervreemding van activa",
+      "title": "Aandelen of fondsen kopen",
+      "irreversibilityNote": "Marktorders worden uitgevoerd tegen de actuele prijs. De werkelijke transactieprijs kan afwijken van wat je zag."
+    },
+    {
+      "id": "B2-2",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B2",
+      "groupName": "Investering en vervreemding van activa",
+      "title": "Activa liquideren",
+      "irreversibilityNote": "Door een actief te verkopen zet je het om in geld tegen de actuele marktprijs; de transactie kan niet ongedaan worden gemaakt."
+    },
+    {
+      "id": "B2-3",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B2",
+      "groupName": "Investering en vervreemding van activa",
+      "title": "Contract voortijdig beëindigen",
+      "irreversibilityNote": "Voortijdige beëindiging leidt meestal tot boetes en het verlies van opgebouwde voordelen."
+    },
+    {
+      "id": "B2-4",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B2",
+      "groupName": "Investering en vervreemding van activa",
+      "title": "Verzekeringspolis afkopen",
+      "irreversibilityNote": "Voortijdig afkopen leidt meestal tot een lagere uitkering en beëindigt de toekomstige dekking."
+    },
+    {
+      "id": "B2-5",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B2",
+      "groupName": "Investering en vervreemding van activa",
+      "title": "Verzekeringspolis opzeggen",
+      "irreversibilityNote": "Opzeggen beëindigt de dekking direct. Opnieuw afsluiten kan een nieuwe risicobeoordeling vereisen tegen hogere premies."
+    },
+    {
+      "id": "B3-1",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B3",
+      "groupName": "Financiële verplichting op lange termijn",
+      "title": "Abonnementsverplichting op lange termijn",
+      "irreversibilityNote": "Meerjarige abonnementen leggen betalingsverplichtingen vast. Bij opzegging wordt de resterende periode mogelijk niet terugbetaald."
+    },
+    {
+      "id": "B3-2",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B3",
+      "groupName": "Financiële verplichting op lange termijn",
+      "title": "Servicecontract afsluiten",
+      "irreversibilityNote": "Servicecontracten scheppen doorlopende financiële verplichtingen; vroegtijdig stoppen leidt meestal tot boetes."
+    },
+    {
+      "id": "B3-3",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B3",
+      "groupName": "Financiële verplichting op lange termijn",
+      "title": "Creditcardautorisatie",
+      "irreversibilityNote": "Afschrijvingen vinden direct plaats bij autorisatie. Een betwisting afhandelen kost tijd en is niet gegarandeerd."
+    },
+    {
+      "id": "B3-4",
+      "layer": 2,
+      "layerName": "Kapitaalverplichting",
+      "group": "B3",
+      "groupName": "Financiële verplichting op lange termijn",
+      "title": "Automatische betaling instellen",
+      "irreversibilityNote": "Automatische betalingen gaan direct in. Je moet ze zelf in de gaten houden en zo nodig stopzetten."
+    },
+    {
+      "id": "C1-1",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Contact opnemen met een ex",
+      "irreversibilityNote": "Een gesloten communicatiekanaal heropenen verandert de toestand van de relatie. De reactie van de ander — of het stilzwijgen — is onomkeerbaar zodra het bericht is gezien."
+    },
+    {
+      "id": "C1-2",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Bericht om het uit te maken",
+      "irreversibilityNote": "Een verstuurd bericht kan niet worden teruggedraaid. De ontvanger zal het zien."
+    },
+    {
+      "id": "C1-3",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Excuusbericht",
+      "irreversibilityNote": "Een verstuurd excuus definieert de relatie opnieuw. De ontvanger zal het op zijn eigen manier interpreteren."
+    },
+    {
+      "id": "C1-4",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Beschuldigend bericht",
+      "irreversibilityNote": "Een verstuurde beschuldiging kan niet worden teruggenomen. De impact op de relatie is direct."
+    },
+    {
+      "id": "C1-5",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Dreigbericht",
+      "irreversibilityNote": "Een verstuurde dreiging kan niet worden ingetrokken en kan juridische gevolgen hebben die verder gaan dan de relatie."
+    },
+    {
+      "id": "C1-6",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C1",
+      "groupName": "Emotioneel bericht",
+      "title": "Een geheim onthullen",
+      "irreversibilityNote": "Een gedeeld bericht kan niet worden teruggehaald. Dat de ontvanger het weet, is blijvend."
+    },
+    {
+      "id": "C2-1",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C2",
+      "groupName": "Verandering in sociale relaties",
+      "title": "Iemand blokkeren",
+      "irreversibilityNote": "Blokkeren beëindigt de mogelijkheid van de ander om contact met je op te nemen en kan de relatie blijvend veranderen."
+    },
+    {
+      "id": "C2-2",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C2",
+      "groupName": "Verandering in sociale relaties",
+      "title": "Een groep verlaten",
+      "irreversibilityNote": "Een groep verlaten ontneemt je de toegang tot de groepsgeschiedenis en kan door andere leden als een sociale breuk worden opgevat."
+    },
+    {
+      "id": "C2-3",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C2",
+      "groupName": "Verandering in sociale relaties",
+      "title": "Ontvolgen of ontvrienden",
+      "irreversibilityNote": "De ander kan het merken, en de sociale relatie tussen jullie kan erdoor veranderen."
+    },
+    {
+      "id": "C2-4",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C2",
+      "groupName": "Verandering in sociale relaties",
+      "title": "Relatiestatus wijzigen",
+      "irreversibilityNote": "Je relatiestatus openbaar wijzigen brengt je netwerk op de hoogte en verandert hoe anderen je zien."
+    },
+    {
+      "id": "C2-5",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C2",
+      "groupName": "Verandering in sociale relaties",
+      "title": "Openbare bekentenis of verklaring",
+      "irreversibilityNote": "Een openbare verklaring is direct zichtbaar en kan niet volledig worden teruggetrokken zodra ze is gezien."
+    },
+    {
+      "id": "C3-1",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C3",
+      "groupName": "Wijziging van digitale identiteit",
+      "title": "Gebruikersnaam of weergavenaam wijzigen",
+      "irreversibilityNote": "Een accountnaam wijzigen verbreekt de koppeling met eerdere vermeldingen en kan mensen die je kennen in verwarring brengen."
+    },
+    {
+      "id": "C3-2",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C3",
+      "groupName": "Wijziging van digitale identiteit",
+      "title": "Socialemedia-account verwijderen",
+      "irreversibilityNote": "Een account verwijderen haalt je aanwezigheid en volgers weg. De hersteltermijn is kort of ontbreekt."
+    },
+    {
+      "id": "C3-3",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C3",
+      "groupName": "Wijziging van digitale identiteit",
+      "title": "LinkedIn-profiel verwijderen",
+      "irreversibilityNote": "Een professioneel profiel verwijderen wist je openbare loopbaangeschiedenis en netwerkconnecties."
+    },
+    {
+      "id": "C3-4",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C3",
+      "groupName": "Wijziging van digitale identiteit",
+      "title": "Profiel in datingapp verwijderen",
+      "irreversibilityNote": "Een profiel verwijderen wist meestal ook de matchgeschiedenis en gesprekken, die niet kunnen worden hersteld."
+    },
+    {
+      "id": "C3-5",
+      "layer": 3,
+      "layerName": "Identiteitsoverdracht",
+      "group": "C3",
+      "groupName": "Wijziging van digitale identiteit",
+      "title": "Account van openbaar naar privé zetten",
+      "irreversibilityNote": "Een account privé zetten haalt het direct uit openbare zoekresultaten en kan bereik kosten dat niet terug te winnen is."
+    },
+    {
+      "id": "D1-1",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D1",
+      "groupName": "Elektronische handtekening",
+      "title": "NDA ondertekenen",
+      "irreversibilityNote": "Het ondertekenen van een NDA schept op het moment van ondertekening juridisch afdwingbare geheimhoudingsverplichtingen."
+    },
+    {
+      "id": "D1-2",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D1",
+      "groupName": "Elektronische handtekening",
+      "title": "Contract ondertekenen",
+      "irreversibilityNote": "Na ondertekening ben je gebonden aan de voorwaarden van het contract. Beëindiging vereist instemming van de andere partij of een juridische procedure."
+    },
+    {
+      "id": "D1-3",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D1",
+      "groupName": "Elektronische handtekening",
+      "title": "Geheimhoudingsovereenkomst ondertekenen",
+      "irreversibilityNote": "Ondertekening schept directe en onherroepelijke geheimhoudingsverplichtingen."
+    },
+    {
+      "id": "D1-4",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D1",
+      "groupName": "Elektronische handtekening",
+      "title": "Concurrentiebeding ondertekenen",
+      "irreversibilityNote": "Een concurrentiebeding ondertekenen beperkt je toekomstige arbeidsmogelijkheden gedurende de vastgelegde periode."
+    },
+    {
+      "id": "D2-1",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D2",
+      "groupName": "Indienen van juridische documenten",
+      "title": "Belastingaangifte",
+      "irreversibilityNote": "Een ingediende aangifte schept een officiële vastlegging. Correcties vereisen een formele procedure."
+    },
+    {
+      "id": "D2-2",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D2",
+      "groupName": "Indienen van juridische documenten",
+      "title": "Bedrijf oprichten",
+      "irreversibilityNote": "Een bedrijf oprichten creëert een rechtspersoon met verplichtingen. Ontbinding is een aparte formele procedure."
+    },
+    {
+      "id": "D2-3",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D2",
+      "groupName": "Indienen van juridische documenten",
+      "title": "Merkaanvraag",
+      "irreversibilityNote": "Een aanvraag komt in het openbare register terecht en brengt kosten met zich mee, ongeacht de uitkomst."
+    },
+    {
+      "id": "D2-4",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D2",
+      "groupName": "Indienen van juridische documenten",
+      "title": "Octrooiaanvraag",
+      "irreversibilityNote": "Een octrooiaanvraag maakt je uitvinding na 18 maanden openbaar en kan niet worden ingetrokken."
+    },
+    {
+      "id": "D3-1",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D3",
+      "groupName": "Rechtszaken en meldingen",
+      "title": "Rechtszaak aanspannen",
+      "irreversibilityNote": "Een rechtszaak aanspannen start een formele procedure; halverwege stoppen is moeilijk en kostbaar."
+    },
+    {
+      "id": "D3-2",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D3",
+      "groupName": "Rechtszaken en meldingen",
+      "title": "Account of inhoud melden",
+      "irreversibilityNote": "Een ingediende melding start een beoordelingsproces van het platform dat los van jou verdergaat."
+    },
+    {
+      "id": "D3-3",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D3",
+      "groupName": "Rechtszaken en meldingen",
+      "title": "Formele klacht tegen een bedrijf",
+      "irreversibilityNote": "Een formele klacht schept een vastlegging en start procedures die de andere partij raken."
+    },
+    {
+      "id": "D3-4",
+      "layer": 4,
+      "layerName": "Juridische binding",
+      "group": "D3",
+      "groupName": "Rechtszaken en meldingen",
+      "title": "Getuigenverklaring of formele verklaring indienen",
+      "irreversibilityNote": "Een ingediende verklaring wordt onderdeel van het officiële dossier; correcties vereisen een formele procedure."
+    },
+    {
+      "id": "E1-1",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E1",
+      "groupName": "Medische toestemming",
+      "title": "Toestemming voor een operatie ondertekenen",
+      "irreversibilityNote": "Het ondertekenen van een toestemmingsformulier voor een operatie geeft toestemming voor een ingreep met lichamelijke gevolgen die niet volledig kunnen worden teruggedraaid."
+    },
+    {
+      "id": "E1-2",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E1",
+      "groupName": "Medische toestemming",
+      "title": "Toestemming voor het delen van medische gegevens",
+      "irreversibilityNote": "Medische gegevens die met een ontvanger zijn gedeeld, kunnen niet bij die ontvanger worden teruggehaald."
+    },
+    {
+      "id": "E1-3",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E1",
+      "groupName": "Medische toestemming",
+      "title": "Diagnoserapport uploaden",
+      "irreversibilityNote": "Geüploade gezondheidsgegevens komen terecht in systemen waaruit je ze mogelijk niet volledig kunt verwijderen."
+    },
+    {
+      "id": "E2-1",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E2",
+      "groupName": "Gezondheidsverplichting op lange termijn",
+      "title": "Behandeling starten",
+      "irreversibilityNote": "Een behandeling starten schept een medisch dossier en kan fysiologische effecten hebben die zich in de loop van de tijd opstapelen."
+    },
+    {
+      "id": "E2-2",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E2",
+      "groupName": "Gezondheidsverplichting op lange termijn",
+      "title": "Behandeling stoppen",
+      "irreversibilityNote": "Een behandeling stoppen kan medische gevolgen hebben. De vastlegging van de onderbreking wordt onderdeel van je medische geschiedenis."
+    },
+    {
+      "id": "E2-3",
+      "layer": 5,
+      "layerName": "Medische verplichting",
+      "group": "E2",
+      "groupName": "Gezondheidsverplichting op lange termijn",
+      "title": "Registratie als orgaandonor",
+      "irreversibilityNote": "Donorregistratie is een formele vastlegging. Intrekken vereist een uitdrukkelijke herroepingsprocedure."
+    },
+    {
+      "id": "F1-1",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F1",
+      "groupName": "Autorisatie van AI-agents",
+      "title": "AI aankoopbevoegdheid geven",
+      "irreversibilityNote": "Zodra een AI-agent gemachtigd is om namens jou aankopen te doen, kunnen transacties plaatsvinden zonder verdere bevestiging van jou."
+    },
+    {
+      "id": "F1-2",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F1",
+      "groupName": "Autorisatie van AI-agents",
+      "title": "AI toestemming geven om op sociale media te posten",
+      "irreversibilityNote": "Inhoud die een AI-agent namens jou plaatst, is openbaar onder jouw naam en kan niet vooraf worden gecontroleerd."
+    },
+    {
+      "id": "F1-3",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F1",
+      "groupName": "Autorisatie van AI-agents",
+      "title": "Geautomatiseerd handelen inschakelen",
+      "irreversibilityNote": "Geautomatiseerd handelen loopt continu door zonder dat voor elke transactie je bevestiging nodig is."
+    },
+    {
+      "id": "F2-1",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F2",
+      "groupName": "Digitale nalatenschap",
+      "title": "Erfgenaamcontact aanwijzen",
+      "irreversibilityNote": "Het aangewezen erfgenaamcontact kan na je overlijden toegang krijgen tot je digitale aanwezigheid."
+    },
+    {
+      "id": "F2-2",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F2",
+      "groupName": "Digitale nalatenschap",
+      "title": "Digitaal testament opstellen",
+      "irreversibilityNote": "Een digitaal testament legt vast wat er na je overlijden met je accounts gebeurt. Wijzigen vereist een nieuw document."
+    },
+    {
+      "id": "F2-3",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F2",
+      "groupName": "Digitale nalatenschap",
+      "title": "Accounterfgenaam aanwijzen",
+      "irreversibilityNote": "Een accounterfgenaam aanwijzen draagt de zeggenschap over je activa over aan iemand anders zodra aan de voorwaarden is voldaan."
+    },
+    {
+      "id": "F3-1",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F3",
+      "groupName": "Biometrische koppeling",
+      "title": "Gezichtsherkenning koppelen",
+      "irreversibilityNote": "Biometrische gegevens die aan een account zijn gekoppeld, kunnen na registratie niet volledig uit alle systemen worden verwijderd."
+    },
+    {
+      "id": "F3-2",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F3",
+      "groupName": "Biometrische koppeling",
+      "title": "Registratie voor permanente identiteitsverificatie",
+      "irreversibilityNote": "Een permanente identiteitskoppeling verbindt je fysieke identiteit met een digitaal systeem en is moeilijk in te trekken."
+    },
+    {
+      "id": "F4-1",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F4",
+      "groupName": "AI-metgezel en relatie",
+      "title": "AI-metgezel verwijderen",
+      "irreversibilityNote": "Een AI-metgezel verwijderen wist de volledige gespreksgeschiedenis en het begrip van jou dat hij heeft opgebouwd."
+    },
+    {
+      "id": "F4-2",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F4",
+      "groupName": "AI-metgezel en relatie",
+      "title": "Gevoelige persoonsgegevens delen met een AI-systeem",
+      "irreversibilityNote": "Gegevens die met een AI-systeem zijn gedeeld, kunnen voor training worden gebruikt en kunnen niet volledig worden teruggehaald."
+    },
+    {
+      "id": "F4-3",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F4",
+      "groupName": "AI-metgezel en relatie",
+      "title": "AI-agent toegang geven tot persoonlijke accounts",
+      "irreversibilityNote": "Zodra een AI-agent toegang heeft tot een account, kan hij namens jou handelen in alle gekoppelde diensten."
+    },
+    {
+      "id": "F5-1",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F5",
+      "groupName": "Verplichting tegenover autonome systemen",
+      "title": "Autonome agent inzetten",
+      "irreversibilityNote": "Een ingezette autonome agent gaat zelfstandig handelen. Zijn handelingen kunnen moeilijk te traceren of terug te draaien zijn."
+    },
+    {
+      "id": "F5-2",
+      "layer": 6,
+      "layerName": "Opkomende autonomie",
+      "group": "F5",
+      "groupName": "Verplichting tegenover autonome systemen",
+      "title": "Onomkeerbare overdracht van eigendom van digitale activa",
+      "irreversibilityNote": "Eigendom van digitale activa dat op een blockchain is overgedragen, is permanent; alleen de ontvanger kan het uit eigen beweging teruggeven."
+    }
+  ]
+}
