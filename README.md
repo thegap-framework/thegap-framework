@@ -6,6 +6,8 @@ THE GAP Framework defines an external neutral layer that AI systems can enumerat
 
 Specification license: CC BY 4.0 | Applications: all rights reserved
 
+**Standard site (canonical spec-ID anchors for 82 UDIA and 90 WSCA contexts):** https://thegap-framework.github.io/thegap-framework/
+
 ---
 
 ## The Structural Problem
