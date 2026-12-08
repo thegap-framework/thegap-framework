@@ -44,6 +44,10 @@ Every file's `_meta.translation` block records:
 - Field review: PASS (GPT, 2026-12-04).
 - **Native-speaker review: not performed.** Corrections from native speakers are welcome as issues or pull requests.
 
+## Known issue: Traditional Chinese source file (KI-12)
+
+`udia-v1.zh-Hant.json` is part of the published V1 specification and is kept as published. It uses some terms that are not standard Taiwan usage: 數據 (30 occurrences, including the Layer 1 name 數據終結性) where Taiwan usage is 資料, and 用戶 (1 occurrence) where Taiwan usage is 使用者. This is a language-editing issue, not a change in meaning. The file will not be edited in this version; the terms are scheduled for correction in the next specification revision. The English JSON files remain the normative source.
+
 ## License
 
 CC BY 4.0, the same as the specification.
