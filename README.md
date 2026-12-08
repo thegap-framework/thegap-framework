@@ -10,6 +10,8 @@ Specification license: CC BY 4.0 | Applications: all rights reserved
 
 **Context files in 16 more languages:** [`contexts/`](contexts/) — translations of the specification fields; the English JSON files remain normative.
 
+**Normative language:** `udia-v1.json` and `wsca-v1.json` (English) are the normative source. `udia-v1.zh-Hant.json` and `wsca-v1.zh-Hant.json` are Traditional Chinese translations; if a translation differs from the English file, the English file applies.
+
 ---
 
 ## The Structural Problem
