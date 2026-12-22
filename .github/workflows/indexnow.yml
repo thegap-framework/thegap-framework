@@ -1,0 +1,23 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**.html', 'docs/sitemap.xml']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for the site to deploy
+        run: sleep 120
+      - name: Send changed pages to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          SITE_BASE: https://thegap-framework.github.io/thegap-framework
+          SITEMAP: docs/sitemap.xml
+          ROOT: 'docs/'
+          INDEXNOW_KEY: fdf21162f260591d0f43ebe9c1fd2f46
+          KEY_LOCATION: https://thegap-framework.github.io/thegap-framework/fdf21162f260591d0f43ebe9c1fd2f46.txt
+        run: python3 .github/indexnow.py
