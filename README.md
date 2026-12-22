@@ -143,7 +143,7 @@ Both applications derive legal defensibility from product architecture, not disc
 ## Citation
 
 Hsieh, A. (2026). *THE GAP: A Neutral Layer Standard for Irreversible Digital Decisions.*
-Zenodo: https://doi.org/10.5281/zenodo.19437476
+Zenodo: https://doi.org/10.5281/zenodo.19437475
 
 ---
 
